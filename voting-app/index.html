@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simple Vote</title>
+  <link rel="stylesheet" href="/style.css">
+  <script src="/app.js" defer></script>
+</head>
+<body>
+  <main class="shell">
+    <header class="header">
+      <a class="brand" href="/" aria-label="Simple Vote home"><span class="brand-icon">✓</span> Simple Vote</a>
+      <span class="local-badge"><span></span> LOCAL APP</span>
+    </header>
+
+    <section class="intro">
+      <p class="eyebrow">A LITTLE DEMOCRACY, MADE SIMPLE</p>
+      <h1>Make a choice.<br><em>Make it count.</em></h1>
+      <p>Create a question, share the screen, and let everyone have their say.</p>
+    </section>
+
+    <div class="layout">
+      <section class="card poll-card" aria-labelledby="poll-title">
+        <div class="card-heading"><span class="number">01</span><span>THE CURRENT POLL</span><span class="live">● LIVE</span></div>
+        <div id="poll-content">
+          <h2 id="poll-title">No question yet.</h2>
+          <p class="muted">Create a poll to get the voting started.</p>
+        </div>
+      </section>
+
+      <section class="card admin-card" aria-labelledby="admin-title">
+        <div class="card-heading"><span class="number">02</span><span>THE ADMIN DESK</span></div>
+        <h2 id="admin-title">Ask the room.</h2>
+        <p class="muted">A new question becomes the current poll. Previous votes remain saved on disk.</p>
+        <form id="create-form">
+          <label for="question">YOUR QUESTION</label>
+          <input id="question" name="question" maxlength="200" placeholder="What should we decide?" required>
+          <label for="options">ANSWER OPTIONS <span>ONE PER LINE</span></label>
+          <textarea id="options" name="options" rows="5" placeholder="First option&#10;Second option" required></textarea>
+          <p class="hint">Add 2–10 different options, one per line.</p>
+          <button type="submit" class="button button-dark">Create poll <span>↗</span></button>
+        </form>
+        <p class="note">No login required. Anyone using this computer can create a poll.</p>
+      </section>
+    </div>
+    <p id="message" class="message" role="status" aria-live="polite"></p>
+    <footer><span>MADE FOR MAKING DECISIONS</span><span>YOUR VOTES STAY ON THIS COMPUTER</span></footer>
+  </main>
+</body>
+</html>
