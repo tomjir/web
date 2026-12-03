@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 680" role="img" aria-label="Šedý grafický zástupný obrázek">
+  <rect width="900" height="680" fill="#d9d9d5"/>
+  <path d="M0 520 230 290l140 140 175-235 355 445v40H0z" fill="#c6c8c2"/>
+  <circle cx="650" cy="190" r="96" fill="#e7e7e2"/>
+  <path d="M0 590h900v90H0z" fill="#c2c5bf"/>
+  <path d="M96 0v680M804 0v680" stroke="#f3f2ed" stroke-opacity=".42" stroke-width="2"/>
+</svg>

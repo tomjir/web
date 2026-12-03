@@ -1,0 +1,998 @@
+/* Kodza License: free to use, client work included. Not to resell or redistribute, ported or not: https://kodza.dev/docs/#print-license */
+/* Kodza — Card
+   An editorial card, clickable as a whole through its title link (one link, one tab stop).
+   On hover the image drifts closer, the border firms up and an arrow slides in.
+   Variants: (default) image on top, --horizontal, --text.
+   Everything is tuned with the --kz-card-* variables. */
+.kodza-card {
+  --kz-card-bg: var(--kz-color-paper, #ffffff);
+  --kz-card-fg: var(--kz-color-ink, #0a0a0a);
+  --kz-card-muted: color-mix(in srgb, var(--kz-card-fg) 62%, transparent);
+  --kz-card-border: color-mix(in srgb, var(--kz-card-fg) 10%, transparent);
+  --kz-card-border-hover: color-mix(in srgb, var(--kz-card-fg) 32%, transparent);
+  --kz-card-radius: calc(16px * var(--kz-radius-scale, 1));
+  --kz-card-pad: 28px;
+  --kz-card-ratio: 4 / 3;
+  --kz-card-duration: 0.9s;
+  --kz-card-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  border-radius: var(--kz-card-radius);
+  background: var(--kz-card-bg);
+  color: var(--kz-card-fg);
+}
+
+/* The border, drawn above the image so it stays whole on hover */
+.kodza-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  border-radius: inherit;
+  box-shadow: inset 0 0 0 1px var(--kz-card-border);
+  pointer-events: none;
+  transition: box-shadow calc(0.35s * var(--kz-motion-scale, 1)) ease;
+}
+
+.kodza-card:hover::before,
+.kodza-card:focus-within::before {
+  box-shadow: inset 0 0 0 1px var(--kz-card-border-hover);
+}
+
+.kodza-card__media {
+  position: relative;
+  aspect-ratio: var(--kz-card-ratio);
+  overflow: hidden;
+}
+
+.kodza-card__media img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform calc(var(--kz-card-duration) * var(--kz-motion-scale, 1)) var(--kz-card-ease);
+}
+
+.kodza-card:hover .kodza-card__media img,
+.kodza-card:focus-within .kodza-card__media img {
+  transform: scale(1.05);
+}
+
+.kodza-card__body {
+  display: grid;
+  gap: 8px;
+  padding: var(--kz-card-pad);
+}
+
+.kodza-card__meta {
+  margin: 0;
+  font-family: var(--kz-font-label, inherit);
+  font-size: var(--kz-font-label-size, 13px);
+  font-weight: var(--kz-font-label-weight, inherit);
+  line-height: var(--kz-font-label-leading, inherit);
+  letter-spacing: var(--kz-font-label-tracking, inherit);
+  text-transform: var(--kz-font-label-case, inherit);
+  color: var(--kz-card-muted);
+}
+
+.kodza-card__title {
+  margin: 0;
+  padding-right: 28px;
+  font-family: var(--kz-font-display, inherit);
+  font-size: calc(22px * var(--kz-font-display-scale, 1));
+  font-weight: var(--kz-font-display-weight, 600);
+  line-height: 1.2;
+  letter-spacing: var(--kz-font-display-tracking, -0.02em);
+  text-transform: var(--kz-font-display-case, inherit);
+  text-wrap: balance; /* no word left alone on the last line */
+}
+
+.kodza-card__text {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--kz-card-muted);
+}
+
+/* The link covers the whole card */
+.kodza-card__link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.kodza-card__link::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* The arrow, top right of the text */
+.kodza-card__body {
+  position: relative;
+}
+
+.kodza-card__body::after {
+  content: "";
+  position: absolute;
+  top: var(--kz-card-pad);
+  right: var(--kz-card-pad);
+  width: 16px;
+  height: 16px;
+  background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12L12 4M5 4h7v7' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'%3E%3Cpath d='M4 12L12 4M5 4h7v7' fill='none' stroke='black' stroke-width='1.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / contain no-repeat;
+  opacity: 0;
+  transform: translate(-6px, 6px);
+  transition:
+    opacity calc(0.3s * var(--kz-motion-scale, 1)) ease,
+    transform calc(0.5s * var(--kz-motion-scale, 1)) var(--kz-card-ease);
+}
+
+.kodza-card:hover .kodza-card__body::after,
+.kodza-card:focus-within .kodza-card__body::after {
+  opacity: 1;
+  transform: none;
+}
+
+.kodza-card:has(.kodza-card__link:focus-visible) {
+  outline: 2px solid var(--kz-card-fg);
+  outline-offset: 3px;
+}
+
+.kodza-card__link:focus-visible {
+  outline: none;
+}
+
+/* Horizontal: the image on the left, the text on the right */
+.kodza-card--horizontal {
+  flex-direction: row;
+}
+
+.kodza-card--horizontal .kodza-card__media {
+  flex: 0 0 42%;
+  aspect-ratio: auto;
+}
+
+.kodza-card--horizontal .kodza-card__body {
+  flex: 1;
+  align-content: end;
+}
+
+@media (max-width: 560px) {
+  .kodza-card--horizontal {
+    flex-direction: column;
+  }
+
+  .kodza-card--horizontal .kodza-card__media {
+    aspect-ratio: var(--kz-card-ratio);
+  }
+}
+
+/* Text only: the content sits at the bottom of the card */
+.kodza-card--text .kodza-card__body {
+  flex: 1;
+  align-content: end;
+  min-height: 180px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kodza-card::before,
+  .kodza-card__media img,
+  .kodza-card__body::after {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* Theming example — on a dark background:
+.dark-section .kodza-card {
+  --kz-card-bg: #161616;
+  --kz-card-fg: #f2f2f0;
+  --kz-card-muted: rgba(242, 242, 240, 0.62);
+  --kz-card-border: rgba(255, 255, 255, 0.12);
+  --kz-card-border-hover: rgba(255, 255, 255, 0.4);
+}
+*/
+
+/* kodza-guard d3660dc57887 — generated by Kodza, do not edit.
+   Theme guard: keeps a site's own CSS (WordPress themes, Bootstrap, CSS resets…) off this
+   component. :not(#_) is always true and weighs as much as an id, so these lines win over
+   theme rules made of classes and tags. Customise the component through its --kz-* variables. */
+
+/* What the browser gives, where the component sets it only in some states: at the lowest weight, so its own rules below put it back */
+
+:where(.kodza-card):not(#_) {
+  outline: revert;
+  outline-offset: revert;
+}
+
+:where(.kodza-card__link):not(#_) {
+  outline: revert;
+}
+
+/* What the browser gives, on everything the component leaves to it */
+
+.kodza-card:not(#_) {
+  border: revert;
+  padding: revert;
+  text-decoration: revert;
+  transition: revert;
+  list-style: revert;
+  box-sizing: revert;
+  box-shadow: revert;
+  appearance: revert;
+  max-height: revert;
+  font-family: revert;
+  font-size: revert;
+  font-weight: revert;
+  font-style: revert;
+  line-height: revert;
+  letter-spacing: revert;
+  text-transform: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__media:not(#_),
+.kodza-card__body:not(#_) {
+  box-sizing: revert;
+}
+
+.kodza-card__meta:not(#_) {
+  border: revert;
+  padding: revert;
+  border-radius: revert;
+  outline: revert;
+  text-decoration: revert;
+  transition: revert;
+  list-style: revert;
+  box-sizing: revert;
+  float: revert;
+  position: revert;
+  background-color: revert;
+  background-image: revert;
+  box-shadow: revert;
+  outline-offset: revert;
+  appearance: revert;
+  max-width: revert;
+  max-height: revert;
+  font-style: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__title:not(#_) {
+  border: revert;
+  border-radius: revert;
+  outline: revert;
+  text-decoration: revert;
+  transition: revert;
+  list-style: revert;
+  box-sizing: revert;
+  float: revert;
+  position: revert;
+  padding-top: revert;
+  padding-bottom: revert;
+  padding-left: revert;
+  background-color: revert;
+  background-image: revert;
+  box-shadow: revert;
+  outline-offset: revert;
+  appearance: revert;
+  max-width: revert;
+  max-height: revert;
+  color: revert;
+  font-style: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__link:not(#_) {
+  border: revert;
+  margin: revert;
+  padding: revert;
+  border-radius: revert;
+  transition: revert;
+  list-style: revert;
+  box-sizing: revert;
+  float: revert;
+  position: revert;
+  background-color: revert;
+  background-image: revert;
+  box-shadow: revert;
+  outline-offset: revert;
+  appearance: revert;
+  max-width: revert;
+  max-height: revert;
+  font-family: revert;
+  font-size: revert;
+  font-weight: revert;
+  font-style: revert;
+  line-height: revert;
+  letter-spacing: revert;
+  text-transform: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__text:not(#_) {
+  border: revert;
+  padding: revert;
+  border-radius: revert;
+  outline: revert;
+  text-decoration: revert;
+  transition: revert;
+  list-style: revert;
+  box-sizing: revert;
+  float: revert;
+  position: revert;
+  background-color: revert;
+  background-image: revert;
+  box-shadow: revert;
+  outline-offset: revert;
+  appearance: revert;
+  max-width: revert;
+  max-height: revert;
+  font-family: revert;
+  font-weight: revert;
+  font-style: revert;
+  letter-spacing: revert;
+  text-transform: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__media img:where(:not([class*="kodza-"])):not(#_) {
+  border: revert;
+  margin: revert;
+  padding: revert;
+  border-radius: revert;
+  outline: revert;
+  text-decoration: revert;
+  list-style: revert;
+  box-sizing: revert;
+  float: revert;
+  position: revert;
+  background-color: revert;
+  background-image: revert;
+  box-shadow: revert;
+  outline-offset: revert;
+  appearance: revert;
+  max-width: revert;
+  max-height: revert;
+  color: revert;
+  font-family: revert;
+  font-size: revert;
+  font-weight: revert;
+  font-style: revert;
+  line-height: revert;
+  letter-spacing: revert;
+  text-transform: revert;
+  text-underline-offset: revert;
+  text-align: revert;
+  text-indent: revert;
+  text-shadow: revert;
+  vertical-align: revert;
+}
+
+.kodza-card__meta:not(#_):where(:not([hidden])),
+.kodza-card__title:not(#_):where(:not([hidden])),
+.kodza-card__link:not(#_):where(:not([hidden])),
+.kodza-card__text:not(#_):where(:not([hidden])) {
+  display: revert;
+}
+
+.kodza-card__meta:not(#_):where([hidden]),
+.kodza-card__title:not(#_):where([hidden]),
+.kodza-card__link:not(#_):where([hidden]),
+.kodza-card__text:not(#_):where([hidden]) {
+  display: none;
+}
+
+.kodza-card:not(#_)::before,
+.kodza-card__link:not(#_)::after,
+.kodza-card__body:not(#_)::after {
+  box-sizing: revert;
+}
+
+/* The component's own rules, one step stronger: real buttons and fields, what it sets on tags themes style (links, lists, headings, images…), and the root width (a theme may narrow it, never widen it) */
+
+.kodza-card:not(#_) {
+  position: relative;
+  display: flex;
+  border-radius: var(--kz-card-radius);
+  background: var(--kz-card-bg);
+  color: var(--kz-card-fg);
+}
+
+.kodza-card__media img:not(#_) {
+  display: block;
+  transition: transform calc(var(--kz-card-duration) * var(--kz-motion-scale, 1)) var(--kz-card-ease);
+}
+
+.kodza-card__meta:not(#_) {
+  margin: 0;
+  font-family: var(--kz-font-label, inherit);
+  font-size: var(--kz-font-label-size, 13px);
+  font-weight: var(--kz-font-label-weight, inherit);
+  line-height: var(--kz-font-label-leading, inherit);
+  letter-spacing: var(--kz-font-label-tracking, inherit);
+  text-transform: var(--kz-font-label-case, inherit);
+  color: var(--kz-card-muted);
+}
+
+.kodza-card__title:not(#_) {
+  margin: 0;
+  padding-right: 28px;
+  font-family: var(--kz-font-display, inherit);
+  font-size: calc(22px * var(--kz-font-display-scale, 1));
+  font-weight: var(--kz-font-display-weight, 600);
+  line-height: 1.2;
+  letter-spacing: var(--kz-font-display-tracking, -0.02em);
+  text-transform: var(--kz-font-display-case, inherit);
+}
+
+.kodza-card__text:not(#_) {
+  margin: 0;
+  font-size: 15px;
+  line-height: 1.55;
+  color: var(--kz-card-muted);
+}
+
+.kodza-card__link:not(#_) {
+  color: inherit;
+  text-decoration: none;
+}
+
+.kodza-card:has(.kodza-card__link:focus-visible):not(#_) {
+  outline: 2px solid var(--kz-card-fg);
+  outline-offset: 3px;
+}
+
+.kodza-card__link:focus-visible:not(#_) {
+  outline: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .kodza-card__media img:not(#_) {
+    transition-duration: 0.01ms !important;
+  }
+}
+
+:root {
+  color-scheme: light;
+  --kz-color-ink: #1d2925;
+  --kz-color-paper: #fffefa;
+  --kz-color-page: #f3f2ed;
+  --kz-color-accent: #d65b42;
+  --kz-font-display: "Arial", sans-serif;
+  --kz-font-display-weight: 600;
+  --kz-font-display-tracking: -0.045em;
+  --kz-font-label: "Arial", sans-serif;
+  --kz-font-label-size: 0.72rem;
+  --kz-font-label-weight: 600;
+  --kz-font-label-tracking: 0.1em;
+  --kz-font-label-case: uppercase;
+  --kz-radius-scale: 0.8;
+  --kz-page-width: 1280px;
+  --kz-page-gutter: clamp(20px, 5vw, 72px);
+  font-family: "Arial", sans-serif;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--kz-color-page);
+  color: var(--kz-color-ink);
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+a {
+  color: inherit;
+}
+
+a:focus-visible {
+  outline: 2px solid var(--kz-color-accent);
+  outline-offset: 4px;
+}
+
+.site-header,
+.site-main,
+.site-footer {
+  width: min(100%, var(--kz-page-width));
+  margin-inline: auto;
+  padding-inline: var(--kz-page-gutter);
+}
+
+.site-header {
+  position: relative;
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 32px;
+  min-height: 100px;
+  border-bottom: 1px solid rgb(29 41 37 / 12%);
+}
+
+.brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+  text-decoration: none;
+}
+
+.brand-mark {
+  width: 40px;
+  height: 40px;
+  color: var(--kz-color-accent);
+}
+
+.brand-name {
+  display: grid;
+  line-height: 1;
+}
+
+.brand-name strong {
+  font-size: 1.05rem;
+  letter-spacing: 0.14em;
+}
+
+.brand-name span {
+  margin-top: 6px;
+  color: #64716b;
+  font-size: 0.62rem;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 8px 26px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  display: inline-block;
+  padding-block: 8px;
+  color: #53605a;
+  font-size: 0.88rem;
+  text-decoration: none;
+  transition: color 180ms ease;
+}
+
+.site-nav a:hover,
+.site-nav a[aria-current="page"] {
+  color: var(--kz-color-ink);
+}
+
+.site-nav a[aria-current="page"] {
+  box-shadow: inset 0 -1px var(--kz-color-accent);
+}
+
+.site-main {
+  padding-block: 58px 112px;
+}
+
+.eyebrow {
+  margin: 0 0 18px;
+  color: var(--kz-color-accent);
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.page-hero {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(300px, 0.86fr);
+  align-items: center;
+  gap: clamp(36px, 7vw, 104px);
+  padding-block: clamp(30px, 6vw, 78px) clamp(64px, 9vw, 116px);
+}
+
+.page-hero--single {
+  grid-template-columns: minmax(0, 840px);
+  padding-bottom: 64px;
+}
+
+.page-hero h1 {
+  max-width: 780px;
+  margin: 0;
+  font-size: clamp(3rem, 7.3vw, 6.8rem);
+  font-weight: 500;
+  letter-spacing: -0.075em;
+  line-height: 0.98;
+  text-wrap: balance;
+}
+
+.page-hero--single h1 {
+  font-size: clamp(3rem, 6vw, 5.2rem);
+}
+
+.hero-copy {
+  max-width: 510px;
+  margin: 26px 0 0;
+  color: #5d6862;
+  font-size: clamp(1rem, 1.5vw, 1.15rem);
+  line-height: 1.75;
+}
+
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 30px;
+}
+
+.button {
+  display: inline-flex;
+  min-height: 48px;
+  align-items: center;
+  justify-content: center;
+  padding: 0 20px;
+  border: 1px solid var(--kz-color-ink);
+  border-radius: 999px;
+  background: var(--kz-color-ink);
+  color: #fffefa;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 180ms ease, color 180ms ease;
+}
+
+.button:hover {
+  background: transparent;
+  color: var(--kz-color-ink);
+}
+
+.button--quiet {
+  background: transparent;
+  color: var(--kz-color-ink);
+}
+
+.button--quiet:hover {
+  background: var(--kz-color-ink);
+  color: #fffefa;
+}
+
+.hero-visual,
+.visual-placeholder {
+  overflow: hidden;
+  background: #d9d9d5;
+}
+
+.hero-visual {
+  position: relative;
+  min-height: 350px;
+  aspect-ratio: 1.12 / 1;
+  border-radius: 4px;
+}
+
+.hero-visual img,
+.visual-placeholder img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.hero-visual img {
+  position: absolute;
+  inset: 0;
+}
+
+.hero-note {
+  position: absolute;
+  right: 18px;
+  bottom: 18px;
+  padding: 10px 14px;
+  background: var(--kz-color-paper);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.section-heading {
+  display: flex;
+  align-items: end;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 30px;
+}
+
+.section-heading h2 {
+  max-width: 700px;
+  margin: 0;
+  font-size: clamp(2rem, 4vw, 3.8rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.05;
+  text-wrap: balance;
+}
+
+.section-heading p {
+  max-width: 420px;
+  margin: 0;
+  color: #68736d;
+}
+
+.content-section {
+  margin-top: 74px;
+}
+
+.card-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.visual-placeholder {
+  aspect-ratio: 1.35 / 1;
+  border-radius: 4px;
+}
+
+.intro-band {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 32px;
+  align-items: start;
+  margin-top: 74px;
+  padding: clamp(26px, 5vw, 58px);
+  background: #e5e5df;
+}
+
+.intro-band h2 {
+  margin: 0;
+  font-size: clamp(1.8rem, 3.8vw, 3rem);
+  font-weight: 500;
+  letter-spacing: -0.06em;
+  line-height: 1.1;
+}
+
+.intro-band p {
+  margin: 0;
+  color: #59645e;
+}
+
+.price-list {
+  border-top: 1px solid rgb(29 41 37 / 20%);
+}
+
+.price-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(180px, 0.8fr) minmax(140px, 0.45fr);
+  gap: 24px;
+  align-items: center;
+  padding: 24px 0;
+  border-bottom: 1px solid rgb(29 41 37 / 20%);
+}
+
+.price-row h2 {
+  margin: 0;
+  font-size: 1.18rem;
+  font-weight: 600;
+}
+
+.price-row p {
+  margin: 0;
+  color: #68736d;
+  font-size: 0.9rem;
+}
+
+.price-row strong {
+  justify-self: end;
+  font-size: 1.05rem;
+  white-space: nowrap;
+}
+
+.price-note {
+  max-width: 680px;
+  margin-top: 24px;
+  color: #68736d;
+  font-size: 0.88rem;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: clamp(32px, 8vw, 112px);
+  padding-top: 12px;
+}
+
+.contact-details {
+  display: grid;
+  gap: 26px;
+}
+
+.contact-details p {
+  margin: 0;
+  color: #68736d;
+}
+
+.contact-details a {
+  color: var(--kz-color-ink);
+  text-decoration-thickness: 1px;
+  text-underline-offset: 4px;
+}
+
+.contact-details strong {
+  display: block;
+  margin-bottom: 5px;
+  color: var(--kz-color-ink);
+  font-size: 0.74rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.contact-panel {
+  min-height: 310px;
+  padding: clamp(24px, 4vw, 42px);
+  background: #e5e5df;
+}
+
+.contact-panel h2 {
+  margin: 0 0 12px;
+  font-size: clamp(1.7rem, 3vw, 2.5rem);
+  font-weight: 500;
+  letter-spacing: -0.055em;
+  line-height: 1.1;
+}
+
+.contact-panel p {
+  max-width: 440px;
+  margin: 0 0 24px;
+  color: #59645e;
+}
+
+.site-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  min-height: 100px;
+  border-top: 1px solid rgb(29 41 37 / 12%);
+  color: #68736d;
+  font-size: 0.8rem;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.footer-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 18px;
+}
+
+.footer-links a {
+  text-decoration: none;
+}
+
+@media (max-width: 900px) {
+  .site-header {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    gap: 15px;
+    padding-block: 20px;
+  }
+
+  .site-nav ul {
+    justify-content: flex-start;
+    gap: 5px 20px;
+  }
+
+  .page-hero {
+    grid-template-columns: 1fr;
+  }
+
+  .hero-visual {
+    width: min(100%, 620px);
+    min-height: 280px;
+  }
+
+  .section-heading {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 620px) {
+  .site-header {
+    min-height: auto;
+  }
+
+  .site-nav ul {
+    gap: 2px 14px;
+  }
+
+  .site-nav a {
+    font-size: 0.8rem;
+  }
+
+  .site-main {
+    padding-top: 28px;
+    padding-bottom: 72px;
+  }
+
+  .page-hero {
+    gap: 32px;
+    padding-block: 28px 66px;
+  }
+
+  .page-hero--single {
+    padding-bottom: 42px;
+  }
+
+  .hero-visual {
+    min-height: 230px;
+  }
+
+  .card-grid,
+  .intro-band,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .content-section,
+  .intro-band {
+    margin-top: 54px;
+  }
+
+  .price-row {
+    grid-template-columns: 1fr auto;
+    gap: 6px 16px;
+  }
+
+  .price-row p {
+    grid-column: 1;
+  }
+
+  .price-row strong {
+    grid-column: 2;
+    grid-row: 1 / span 2;
+  }
+
+  .site-footer {
+    align-items: flex-start;
+    flex-direction: column;
+    justify-content: center;
+    padding-block: 24px;
+  }
+}
