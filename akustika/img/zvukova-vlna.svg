@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280"
+     role="img" aria-labelledby="wave-title wave-description">
+  <title id="wave-title">Zvuková vlna šířící se od zdroje k uchu</title>
+  <desc id="wave-description">
+    Složená sinusová vlna postupuje prostředím od reproduktoru směrem k uchu.
+  </desc>
+  <defs>
+    <marker id="wave-arrow" markerWidth="10" markerHeight="10"
+            refX="8" refY="5" orient="auto">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#526575"/>
+    </marker>
+  </defs>
+  <rect width="960" height="280" rx="14" fill="#f3f8fa"/>
+  <text x="80" y="58" fill="#172b3a" font-size="18"
+        font-weight="600" text-anchor="middle">
+    Zdroj zvuku
+  </text>
+  <text x="480" y="58" fill="#526575" font-size="18" text-anchor="middle">
+    Vzduch
+  </text>
+  <text x="875" y="238" fill="#172b3a" font-size="18"
+        font-weight="600" text-anchor="middle">
+    Ucho
+  </text>
+  <rect x="55" y="101" width="38" height="76" rx="6" fill="#176b87"/>
+  <path d="M 93 112 L 142 91 L 142 187 L 93 166 Z"
+        fill="#a9e3ed" stroke="#176b87" stroke-width="4"
+        stroke-linejoin="round"/>
+  <path d="M 170 140
+           C 181 140, 184 116, 195 117
+           C 206 118, 209 158, 220 160
+           C 231 162, 235 108, 246 105
+           C 257 102, 261 145, 272 146
+           C 283 147, 287 169, 298 166
+           C 309 163, 313 119, 324 117
+           C 335 115, 339 142, 350 143
+           C 361 144, 365 160, 376 157
+           C 387 154, 391 111, 402 108
+           C 413 105, 417 146, 428 149
+           C 439 152, 443 169, 454 166
+           C 465 163, 469 120, 480 118
+           C 491 116, 495 141, 506 142
+           C 517 143, 521 159, 532 156
+           C 543 153, 547 112, 558 109
+           C 569 106, 573 146, 584 149
+           C 595 152, 599 170, 610 167
+           C 621 164, 625 120, 636 118
+           C 647 116, 651 141, 662 142
+           C 673 143, 677 158, 688 155
+           C 699 152, 703 112, 714 109
+           C 725 106, 729 146, 740 149
+           C 751 152, 755 169, 766 166
+           C 777 163, 781 120, 792 118
+           C 803 116, 807 140, 818 140"
+        fill="none" stroke="#176b87" stroke-width="6"
+        stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M 172 207 H 808" fill="none" stroke="#526575"
+        stroke-width="2" marker-end="url(#wave-arrow)"/>
+  <text x="480" y="235" fill="#526575" font-size="15" text-anchor="middle">
+    Směr šíření zvuku
+  </text>
+  <path d="M 855 105
+           C 879 91, 908 105, 914 128
+           C 919 149, 906 162, 901 177
+           C 897 194, 886 205, 871 204
+           C 857 203, 853 194, 859 185
+           C 864 176, 875 175, 878 164
+           C 881 153, 870 148, 865 139
+           C 858 128, 851 116, 855 105 Z"
+        fill="#a9e3ed" stroke="#104c63" stroke-width="5"
+        stroke-linejoin="round"/>
+  <path d="M 872 121
+           C 887 113, 900 124, 899 137
+           C 898 147, 888 151, 887 160
+           C 886 170, 895 176, 890 185"
+        fill="none" stroke="#104c63" stroke-width="4" stroke-linecap="round"/>
+</svg>

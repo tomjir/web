@@ -1,0 +1,110 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600"
+     role="img" aria-labelledby="fields-title fields-description"
+     font-family="system-ui, sans-serif">
+  <title id="fields-title">Přehled oborů akustiky</title>
+  <desc id="fields-description">
+    Šest oblastí akustiky propojených s ústředním tématem zvuku:
+    fyzikální, hudební, stavební a prostorová, environmentální,
+    fyziologická a psychoakustika a elektroakustika.
+  </desc>
+  <rect width="1000" height="600" rx="16" fill="#f3f8fa"/>
+  <g fill="none" stroke="#9bb9c7" stroke-width="4">
+    <path d="M 310 120 C 365 120, 382 205, 440 258"/>
+    <path d="M 500 185 V 222"/>
+    <path d="M 690 120 C 635 120, 618 205, 560 258"/>
+    <path d="M 310 480 C 365 480, 382 395, 440 342"/>
+    <path d="M 500 410 V 378"/>
+    <path d="M 690 480 C 635 480, 618 395, 560 342"/>
+  </g>
+  <g>
+    <rect x="30" y="45" width="280" height="150" rx="16"
+          fill="#fff" stroke="#176b87" stroke-width="3"/>
+    <circle cx="65" cy="82" r="18" fill="#176b87"/>
+    <text x="65" y="88" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">1</text>
+    <text x="94" y="88" fill="#172b3a" font-size="20" font-weight="700">
+      Fyzikální akustika
+    </text>
+    <text x="55" y="132" fill="#526575" font-size="16">
+      Vznik, šíření a měření zvuku
+    </text>
+
+    <rect x="360" y="35" width="280" height="150" rx="16"
+          fill="#fff" stroke="#8a5a9e" stroke-width="3"/>
+    <circle cx="395" cy="72" r="18" fill="#8a5a9e"/>
+    <text x="395" y="78" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">2</text>
+    <text x="424" y="78" fill="#172b3a" font-size="20" font-weight="700">
+      Hudební akustika
+    </text>
+    <text x="385" y="122" fill="#526575" font-size="16">
+      Tóny, nástroje a ladění
+    </text>
+
+    <rect x="690" y="45" width="280" height="150" rx="16"
+          fill="#fff" stroke="#b87720" stroke-width="3"/>
+    <circle cx="725" cy="82" r="18" fill="#b87720"/>
+    <text x="725" y="88" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">3</text>
+    <text x="754" y="78" fill="#172b3a" font-size="19" font-weight="700">
+      Stavební a prostorová
+    </text>
+    <text x="754" y="102" fill="#172b3a" font-size="19" font-weight="700">
+      akustika
+    </text>
+    <text x="715" y="151" fill="#526575" font-size="16">
+      Zvuk v místnostech a sálech
+    </text>
+
+    <rect x="30" y="405" width="280" height="150" rx="16"
+          fill="#fff" stroke="#40865b" stroke-width="3"/>
+    <circle cx="65" cy="442" r="18" fill="#40865b"/>
+    <text x="65" y="448" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">4</text>
+    <text x="94" y="448" fill="#172b3a" font-size="20" font-weight="700">
+      Environmentální
+    </text>
+    <text x="94" y="472" fill="#172b3a" font-size="20" font-weight="700">
+      akustika
+    </text>
+    <text x="55" y="520" fill="#526575" font-size="16">
+      Hluk a zvuk v okolí
+    </text>
+
+    <rect x="360" y="415" width="280" height="150" rx="16"
+          fill="#fff" stroke="#bd5367" stroke-width="3"/>
+    <circle cx="395" cy="452" r="18" fill="#bd5367"/>
+    <text x="395" y="458" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">5</text>
+    <text x="424" y="448" fill="#172b3a" font-size="17" font-weight="700">
+      Fyziologická a
+    </text>
+    <text x="424" y="472" fill="#172b3a" font-size="17" font-weight="700">
+      psychoakustika
+    </text>
+    <text x="385" y="520" fill="#526575" font-size="16">
+      Sluch a vnímání zvuku
+    </text>
+
+    <rect x="690" y="405" width="280" height="150" rx="16"
+          fill="#fff" stroke="#5267a0" stroke-width="3"/>
+    <circle cx="725" cy="442" r="18" fill="#5267a0"/>
+    <text x="725" y="448" fill="#fff" font-size="16" font-weight="700"
+          text-anchor="middle">6</text>
+    <text x="754" y="448" fill="#172b3a" font-size="20" font-weight="700">
+      Elektroakustika
+    </text>
+    <text x="715" y="492" fill="#526575" font-size="16">
+      Mikrofony, záznam a reprodukce
+    </text>
+  </g>
+  <circle cx="500" cy="300" r="78" fill="#104c63" stroke="#fff"
+          stroke-width="6"/>
+  <text x="500" y="294" fill="#fff" font-size="23" font-weight="700"
+        text-anchor="middle">
+    AKUSTIKA
+  </text>
+  <text x="500" y="322" fill="#d9edf2" font-size="15" text-anchor="middle">
+    studium zvuku
+  </text>
+</svg>

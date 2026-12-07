@@ -206,6 +206,22 @@ h3 {
   min-height: 14rem;
 }
 
+.sound-diagram,
+.field-infographic {
+  margin: 1rem 0;
+  overflow: hidden;
+  border: 1px solid var(--line);
+  border-radius: 0.4rem;
+  background: #f3f8fa;
+}
+
+.sound-diagram img,
+.field-infographic img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
 .site-footer {
   padding: 1.5rem 1rem;
   color: #e7eef2;
