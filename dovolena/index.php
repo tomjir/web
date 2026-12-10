@@ -458,7 +458,6 @@ $monthNames = [1 => 'leden', 'únor', 'březen', 'duben', 'květen', 'červen', 
         <section class="login-panel"><div class="login-box"><p class="eyebrow">VÍTEJTE ZPĚT</p><h2>Přihlášení</h2><p class="muted">Přihlaste se ke svému účtu a pokračujte do svého přehledu.</p>
             <?php if ($loginError !== ''): ?><div class="notice error"><?= h($loginError) ?></div><?php endif; ?>
             <form method="post" class="form-stack"><?= csrfField() ?><input type="hidden" name="action" value="login"><label>Login<input name="login" autocomplete="username" required autofocus></label><label>Heslo<input type="password" name="password" autocomplete="current-password" required></label><button class="button primary wide" type="submit">Přihlásit se <span aria-hidden="true">→</span></button></form>
-            <p class="login-hint">První přihlášení: <strong>admin</strong> / <strong>admin</strong>. Po přihlášení si změňte heslo v profilu.</p>
         </div></section>
     </main>
 <?php else: ?>
