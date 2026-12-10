@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title description">
+  <title id="title">Podélné a příčné mechanické vlnění</title>
+  <desc id="description">Dvě schémata pod sebou. Nahoře se částice podélného vlnění pohybují rovnoběžně se směrem šíření a tvoří zhuštění a zředění. Dole částice příčného vlnění kmitají kolmo ke směru šíření.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#245f68"/>
+    </marker>
+    <marker id="double-arrow" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#245f68"/>
+    </marker>
+  </defs>
+  <rect width="960" height="560" fill="#eaf5f5"/>
+  <path d="M24 276H936" stroke="#c2dfe0" stroke-width="2"/>
+  <text x="36" y="48" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Podélné vlnění</text>
+  <text x="700" y="70" fill="#425d62" font-family="Arial, sans-serif" font-size="17">směr šíření</text>
+  <path d="M540 88H900" fill="none" stroke="#245f68" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#168b94">
+    <circle cx="100" cy="164" r="8"/><circle cx="150" cy="164" r="8"/><circle cx="200" cy="164" r="8"/>
+    <circle cx="214" cy="164" r="8"/><circle cx="228" cy="164" r="8"/><circle cx="242" cy="164" r="8"/><circle cx="256" cy="164" r="8"/>
+    <circle cx="306" cy="164" r="8"/><circle cx="356" cy="164" r="8"/><circle cx="406" cy="164" r="8"/>
+    <circle cx="456" cy="164" r="8"/><circle cx="470" cy="164" r="8"/><circle cx="484" cy="164" r="8"/><circle cx="498" cy="164" r="8"/><circle cx="512" cy="164" r="8"/>
+    <circle cx="562" cy="164" r="8"/><circle cx="612" cy="164" r="8"/><circle cx="662" cy="164" r="8"/>
+    <circle cx="712" cy="164" r="8"/><circle cx="726" cy="164" r="8"/><circle cx="740" cy="164" r="8"/><circle cx="754" cy="164" r="8"/><circle cx="768" cy="164" r="8"/>
+    <circle cx="818" cy="164" r="8"/><circle cx="868" cy="164" r="8"/><circle cx="918" cy="164" r="8"/>
+  </g>
+  <text x="208" y="202" fill="#425d62" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">zhuštění</text>
+  <text x="356" y="202" fill="#425d62" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">zředění</text>
+  <path d="M610 224H710" fill="none" stroke="#245f68" stroke-width="2" marker-start="url(#double-arrow)" marker-end="url(#double-arrow)"/>
+  <text x="730" y="230" fill="#425d62" font-family="Arial, sans-serif" font-size="16">kmitání částic</text>
+  <text x="36" y="320" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Příčné vlnění</text>
+  <text x="700" y="342" fill="#425d62" font-family="Arial, sans-serif" font-size="17">směr šíření</text>
+  <path d="M540 360H900" fill="none" stroke="#245f68" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M96 448H916" fill="none" stroke="#8aa9ac" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M100 448 C150 448 150 378 200 378 S250 448 300 448 S350 518 400 518 S450 448 500 448 S550 378 600 378 S650 448 700 448 S750 518 800 518 S850 448 900 448" fill="none" stroke="#168b94" stroke-width="5" stroke-linecap="round"/>
+  <g fill="#168b94">
+    <circle cx="100" cy="448" r="8"/><circle cx="200" cy="378" r="8"/><circle cx="300" cy="448" r="8"/><circle cx="400" cy="518" r="8"/>
+    <circle cx="500" cy="448" r="8"/><circle cx="600" cy="378" r="8"/><circle cx="700" cy="448" r="8"/><circle cx="800" cy="518" r="8"/><circle cx="900" cy="448" r="8"/>
+  </g>
+  <path d="M150 448V384" fill="none" stroke="#245f68" stroke-width="2" marker-start="url(#double-arrow)" marker-end="url(#double-arrow)"/>
+  <text x="170" y="399" fill="#425d62" font-family="Arial, sans-serif" font-size="16">kmitání částic</text>
+  <text x="620" y="474" fill="#425d62" font-family="Arial, sans-serif" font-size="16">rovnovážná poloha</text>
+</svg>

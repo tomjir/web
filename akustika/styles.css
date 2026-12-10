@@ -206,6 +206,123 @@ h3 {
   min-height: 14rem;
 }
 
+.illustration--wide img {
+  display: block;
+  width: 100%;
+  height: 14rem;
+  object-fit: cover;
+}
+
+.illustration--diagram {
+  background: #eaf5f5;
+}
+
+.illustration--diagram img {
+  object-fit: contain;
+}
+
+.illustration--wave-types {
+  min-height: 0;
+  background: #eaf5f5;
+}
+
+.illustration--wave-types img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.illustration--cradle {
+  min-height: 0;
+  background: #eaf5f5;
+}
+
+.illustration--cradle img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+.knowledge-check {
+  max-width: 68ch;
+  margin-top: 1.5rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--line);
+}
+
+.knowledge-check fieldset {
+  margin: 0 0 1rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--line);
+  border-radius: 0.35rem;
+}
+
+.knowledge-check legend {
+  padding: 0 0.25rem;
+  font-weight: 700;
+}
+
+.knowledge-check fieldset[data-result="correct"] {
+  border-color: #34795d;
+  background: #f0f7f2;
+}
+
+.knowledge-check fieldset[data-result="incorrect"] {
+  border-color: #b94d39;
+  background: #fff4f0;
+}
+
+.knowledge-check__submit {
+  padding: 0.6rem 1rem;
+  border: 0;
+  border-radius: 0.35rem;
+  color: #fff;
+  background: var(--accent-dark);
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.knowledge-check__submit:hover {
+  background: var(--accent);
+}
+
+.knowledge-check__submit:focus-visible {
+  outline: 3px solid #e3aa45;
+  outline-offset: 3px;
+}
+
+.knowledge-check__result {
+  min-height: 1.65em;
+  margin: 0.75rem 0;
+  font-weight: 700;
+}
+
+.knowledge-check label {
+  display: flex;
+  gap: 0.55rem;
+  align-items: flex-start;
+  margin: 0.35rem 0;
+  cursor: pointer;
+}
+
+.knowledge-check input {
+  flex: none;
+  margin-top: 0.4rem;
+  accent-color: var(--accent);
+}
+
+.knowledge-check details {
+  padding: 0.65rem 0.85rem;
+  border-left: 3px solid var(--accent);
+  background: #f2f6f8;
+}
+
+.knowledge-check summary {
+  font-weight: 700;
+  cursor: pointer;
+}
+
 .sound-diagram,
 .field-infographic {
   margin: 1rem 0;

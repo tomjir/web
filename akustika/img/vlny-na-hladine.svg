@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 280" role="img" aria-labelledby="title description">
+  <title id="title">Vlňky na hladině vody</title>
+  <desc id="description">Kruhové vlnky se šíří po hladině od místa dopadu kamene.</desc>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#b9e3e5"/>
+      <stop offset="1" stop-color="#5caeb7"/>
+    </linearGradient>
+    <clipPath id="water-surface">
+      <rect width="960" height="280" rx="8"/>
+    </clipPath>
+  </defs>
+  <g clip-path="url(#water-surface)">
+    <rect width="960" height="280" fill="url(#water)"/>
+    <path d="M0 54 Q160 42 320 54 T640 54 T960 54" fill="none" stroke="#effafa" stroke-width="3" opacity=".8"/>
+    <path d="M0 76 Q120 66 240 76 T480 76 T720 76 T960 76" fill="none" stroke="#effafa" stroke-width="2" opacity=".55"/>
+    <ellipse cx="480" cy="196" rx="330" ry="70" fill="none" stroke="#e9f9f8" stroke-width="4" opacity=".75"/>
+    <ellipse cx="480" cy="196" rx="260" ry="55" fill="none" stroke="#f5ffff" stroke-width="4" opacity=".82"/>
+    <ellipse cx="480" cy="196" rx="190" ry="40" fill="none" stroke="#e9f9f8" stroke-width="4" opacity=".9"/>
+    <ellipse cx="480" cy="196" rx="120" ry="25" fill="none" stroke="#f5ffff" stroke-width="4"/>
+    <path d="M449 190 Q462 180 470 163 Q478 176 480 185 Q485 168 493 160 Q496 179 511 190 Q500 201 480 202 Q460 201 449 190Z" fill="#effafa" opacity=".92"/>
+    <path d="M468 190 Q480 184 492 190 Q488 203 480 207 Q472 203 468 190Z" fill="#53636a"/>
+    <circle cx="455" cy="164" r="4" fill="#f5ffff"/>
+    <circle cx="505" cy="153" r="3" fill="#f5ffff"/>
+    <circle cx="517" cy="176" r="2.5" fill="#f5ffff"/>
+  </g>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Předávání energie mezi pěti kuličkami</title>
+  <desc id="description">Animovaná Newtonova kolébka s pěti kuličkami zavěšenými na provázcích. Krajní kuličky se střídavě vychylují a světelný bod znázorňuje předávání energie přes ostatní kuličky.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#f2f9f8"/>
+      <stop offset="1" stop-color="#dceeee"/>
+    </linearGradient>
+    <radialGradient id="ball" cx="35%" cy="30%">
+      <stop offset="0" stop-color="#68b9bf"/>
+      <stop offset="1" stop-color="#176b78"/>
+    </radialGradient>
+  </defs>
+  <rect width="960" height="500" fill="url(#background)"/>
+  <text x="48" y="42" fill="#526575" font-family="Arial, sans-serif" font-size="24">Newtonova kolébka</text>
+  <rect x="336" y="88" width="288" height="14" rx="7" fill="#344b50"/>
+  <g fill="#526575">
+    <circle cx="390" cy="96" r="5"/><circle cx="435" cy="96" r="5"/><circle cx="480" cy="96" r="5"/><circle cx="525" cy="96" r="5"/><circle cx="570" cy="96" r="5"/>
+  </g>
+  <g stroke="#526575" stroke-width="3" stroke-linecap="round">
+    <g>
+      <line x1="390" y1="96" x2="390" y2="310"/>
+      <circle cx="390" cy="310" r="22" fill="url(#ball)" stroke="#145560" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" values="32 390 96;0 390 96;0 390 96;0 390 96;32 390 96;32 390 96" keyTimes="0;0.1;0.15;0.55;0.65;1" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0.42 0 0.58 1;0 0 1 1;0 0 1 1;0.42 0 0.58 1;0 0 1 1"/>
+    </g>
+    <g>
+      <line x1="435" y1="96" x2="435" y2="310"/>
+      <circle cx="435" cy="310" r="22" fill="url(#ball)" stroke="#145560" stroke-width="2"/>
+    </g>
+    <g>
+      <line x1="480" y1="96" x2="480" y2="310"/>
+      <circle cx="480" cy="310" r="22" fill="url(#ball)" stroke="#145560" stroke-width="2"/>
+    </g>
+    <g>
+      <line x1="525" y1="96" x2="525" y2="310"/>
+      <circle cx="525" cy="310" r="22" fill="url(#ball)" stroke="#145560" stroke-width="2"/>
+    </g>
+    <g>
+      <line x1="570" y1="96" x2="570" y2="310"/>
+      <circle cx="570" cy="310" r="22" fill="url(#ball)" stroke="#145560" stroke-width="2"/>
+      <animateTransform attributeName="transform" type="rotate" values="0 570 96;0 570 96;-32 570 96;0 570 96;0 570 96;0 570 96" keyTimes="0;0.1;0.15;0.55;0.65;1" dur="4s" repeatCount="indefinite" calcMode="spline" keySplines="0 0 1 1;0.42 0 0.58 1;0.42 0 0.58 1;0 0 1 1;0 0 1 1"/>
+    </g>
+  </g>
+  <circle cy="310" r="9" fill="#f2bd50" stroke="#fff" stroke-width="3">
+    <animate attributeName="cx" values="390;435;480;525;570;570;525;480;435;390;390" keyTimes="0;0.1;0.15;0.2;0.25;0.35;0.45;0.55;0.65;0.75;1" dur="4s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0;0;1;1;1;1;1;1;1;0;0" keyTimes="0;0.08;0.1;0.25;0.35;0.55;0.65;0.75;0.85;0.9;1" dur="4s" repeatCount="indefinite"/>
+  </circle>
+  <path d="M250 372H710" stroke="#bdd8d9" stroke-width="2"/>
+  <text x="480" y="408" fill="#425d62" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">Světelný bod znázorňuje předávání energie.</text>
+</svg>
