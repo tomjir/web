@@ -196,6 +196,19 @@ h3 {
   text-align: center;
 }
 
+.fraction {
+  display: inline-grid;
+  grid-template-rows: auto auto;
+  margin: 0 0.1em;
+  line-height: 1.1;
+  text-align: center;
+  vertical-align: middle;
+}
+
+.fraction > span:last-child {
+  border-top: 1px solid currentColor;
+}
+
 .illustration {
   display: block;
   width: 100%;

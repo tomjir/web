@@ -55,34 +55,123 @@
       <main class="content" id="main">
         <p class="eyebrow">Učebnice akustiky · kapitola 4</p>
         <h1>4. Vlastnosti zvuku</h1>
-        <p class="chapter-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vitae justo at lectus posuere consequat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+        <p class="chapter-intro">
+          Zvuk můžeme popsat několika vlastnostmi, které spolu souvisejí, ale přitom neznamenají totéž.
+          Výška tónu souvisí s frekvencí kmitání, hlasitost s tím, jak zvuk vnímáme,
+          zatímco barva tónu nám pomáhá rozeznat různé zdroje (hudební nástroje, lidský hlas apod.).
+          V této kapitole se naučíte tyto vlastnosti rozlišovat
+          a také zjistíte, co nazýváme hlukem, infrazvukem a ultrazvukem.
+        </p>
         <section class="lesson-section" id="s-4-1">
           <h2>4.1 Výška tónu a frekvence</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration illustration--wide" role="img" aria-label="Ilustrační plocha k tématu 4.1 Výška tónu a frekvence"></figure>
+          <p>
+            Výška tónu popisuje, zda zvuk vnímáme jako hluboký, nebo vysoký. U jednoduchého tónu
+            souvisí především s frekvencí <var>f</var>: čím vyšší je frekvence kmitání, tím vyšší tón
+            obvykle slyšíme. Frekvence udává počet kmitů za sekundu a měří se v hertzech (Hz).
+            Například tón o frekvenci 440 Hz je běžně používaný komorní tón <strong>a</strong>.
+          </p>
+          <p>
+            Výšku tónu nezaměňujme s hlasitostí. Zesílením stejného tónu se jeho frekvence nezmění,
+            a proto zůstane stejně vysoký, jen jej uslyšíme hlasitěji. Lidské ucho obvykle vnímá
+            zvuky přibližně od 20&nbsp;Hz do 20&nbsp;000&nbsp;Hz; skutečný rozsah se liší podle člověka a věku.
+          </p>
         </section>
         <section class="lesson-section" id="s-4-2">
           <h2>4.2 Hlasitost a decibelová stupnice</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Hlasitost je subjektivní vjem: stejný zvuk mohou různí lidé vnímat odlišně a záleží také
+            na jeho frekvenci i délce působení. Fyzikálně měříme například akustický tlak nebo hladinu
+            akustického tlaku. Větší změny tlaku obvykle znamenají intenzivnější zvuk, ale údaj
+            v decibelech sám o sobě neříká přesně, jak hlasitě jej každý člověk vnímá.
+          </p>
+          <p>
+            Hladina akustického tlaku se vyjadřuje v decibelech (dB) a používá logaritmickou stupnici.
+            Ve vzduchu se počítá vzhledem k referenčnímu tlaku 20&nbsp;μPa podle vztahu
+          </p>
+          <p class="equation" role="math" aria-label="Hladina akustického tlaku L p se rovná 20 krát dekadický logaritmus poměru efektivního tlaku p ef k referenčnímu tlaku p ref">
+            <var>L</var><sub>p</sub> = 20&nbsp;log<sub>10</sub><span class="fraction" aria-hidden="true"><span><var>p</var><sub>ef</sub></span><span><var>p</var><sub>ref</sub></span></span>
+          </p>
+          <p>
+            Proto decibely nerostou přímo úměrně s akustickým tlakem: zvýšení hladiny o 20&nbsp;dB 
+            odpovídá desetinásobnému efektivnímu akustickému tlaku.
+            Dlouhodobý pobyt v prostředí s vysokou hladinou zvuku
+            může trvale poškodit sluch, proto je důležitá ochrana před nadměrným hlukem.
+          </p>
         </section>
         <section class="lesson-section" id="s-4-3">
           <h2>4.3 Barva tónu</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 4.3 Barva tónu"></figure>
+          <p>
+            Barva tónu, odborně též témbr, nám umožňuje rozlišit dva zvuky se stejnou výškou
+            a podobnou hlasitostí. Proto poznáme, zda stejný tón zahrál klavír, flétna nebo housle.
+            Každý zdroj totiž vytváří jiné složení zvukových vln a jejich změny v čase.
+          </p>
+          <p>
+            Hudební tón obvykle obsahuje základní frekvenci a další složky, takzvané harmonické tóny.
+            Jejich relativní zastoupení a průběh nástupu i doznívání tvoří charakteristickou barvu
+            nástroje nebo hlasu. I když dva nástroje zahrají stejný základní tón, jejich vyšší
+            harmonické složky mohou být různé, díky čemuž znějí odlišně.
+          </p>
         </section>
         <section class="lesson-section" id="s-4-4">
           <h2>4.4 Hudební tón a hluk</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Hudební tón má pravidelný, opakující se průběh a lze u něj určit základní frekvenci,
+            která souvisí s jeho výškou. Čistý tón je zvláštním případem tvořeným jedinou frekvencí;
+            běžné tóny hudebních nástrojů jsou složitější a obsahují také harmonické složky.
+          </p>
+          <p>
+            Hluk mívá nepravidelný průběh a široké nebo proměnlivé frekvenční složení, takže u něj
+            často nelze určit jednu výšku. Rozdíl mezi tónem a hlukem je především fyzikální popis zvuku.
+            Zda je zvuk člověku příjemný, je jiná otázka. Například déšť může být vnímán jako
+            uklidňující, přesto jde z fyzikálního hlediska o hluk.
+          </p>
         </section>
         <section class="lesson-section" id="s-4-5">
           <h2>4.5 Infrazvuk a ultrazvuk</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 4.5 Infrazvuk a ultrazvuk"></figure>
+          <p>
+            Infrazvuk označuje zvukové vlnění s frekvencí nižší než přibližně 20&nbsp;Hz, tedy pod obvyklou
+            dolní hranicí slyšení člověka. Vzniká například při zemětřeseních, sopečné činnosti nebo
+            v některých strojích. Některá zvířata dokážou infrazvuk vnímat a využívat ke komunikaci
+            na velké vzdálenosti (například velryby)
+          </p>
+          <p>
+            Ultrazvuk má frekvenci vyšší než přibližně 20&nbsp;000&nbsp;Hz, a proto jej člověk běžně neslyší.
+            Používá se například v lékařském zobrazování (plod v matčině lůně), 
+            při čištění drobných předmětů (například šperků) nebo v sonarech.
+            Hranice 20&nbsp;Hz a 20&nbsp;kHz jsou přibližné: sluchový rozsah se liší mezi lidmi a s věkem
+            se jeho horní hranice obvykle snižuje.
+          </p>
+        </section>
+        <section class="lesson-section" aria-labelledby="chapter-test-heading">
+          <h2 id="chapter-test-heading">Kontrolní test ke kapitole 4</h2>
+          <form class="knowledge-check" id="chapter-4-quiz" novalidate>
+            <fieldset>
+              <legend>1. Jak souvisí frekvence s výškou tónu?</legend>
+              <label><input type="radio" name="q4-1"> Vyšší frekvence obvykle znamená hlubší tón.</label>
+              <label><input type="radio" name="q4-1" data-correct="true"> Vyšší frekvence obvykle znamená vyšší tón.</label>
+              <label><input type="radio" name="q4-1"> Frekvence ovlivňuje pouze hlasitost.</label>
+            </fieldset>
+            <fieldset>
+              <legend>2. Co znamená zvýšení hladiny akustického tlaku o 20 dB?</legend>
+              <label><input type="radio" name="q4-2"> Efektivní akustický tlak se zdvojnásobí.</label>
+              <label><input type="radio" name="q4-2" data-correct="true"> Efektivní akustický tlak se zvýší desetkrát.</label>
+              <label><input type="radio" name="q4-2"> Frekvence zvuku se zvýší desetkrát.</label>
+            </fieldset>
+            <fieldset>
+              <legend>3. Proč mohou dva nástroje znít odlišně, i když zahrají stejný tón?</legend>
+              <label><input type="radio" name="q4-3" data-correct="true"> Liší se barvou tónu a zastoupením harmonických složek.</label>
+              <label><input type="radio" name="q4-3"> Mají vždy jinou základní frekvenci.</label>
+              <label><input type="radio" name="q4-3"> Zvuk jednoho nástroje se šíří rychleji.</label>
+            </fieldset>
+            <fieldset>
+              <legend>4. Který zvuk označujeme jako ultrazvuk?</legend>
+              <label><input type="radio" name="q4-4"> Zvuk s frekvencí nižší než 20 Hz.</label>
+              <label><input type="radio" name="q4-4"> Každý zvuk, který je pro člověka příliš hlasitý.</label>
+              <label><input type="radio" name="q4-4" data-correct="true"> Zvuk s frekvencí vyšší než přibližně 20 000 Hz.</label>
+            </fieldset>
+            <button class="knowledge-check__submit" type="button" data-quiz-submit>Vyhodnotit test</button>
+            <p class="knowledge-check__result" data-quiz-result aria-live="polite"></p>
+          </form>
         </section>
       </main>
     </div>
@@ -90,5 +179,6 @@
       <p>© 2026 Učebnice akustiky. Vytvořeno ve VS Code s pomocí Github Copilot.</p>
       <p><a href="mailto:akustika@fyzika.net">akustika@fyzika.net</a></p>
     </footer>
+    <script src="quiz.js" defer></script>
   </body>
 </html>
