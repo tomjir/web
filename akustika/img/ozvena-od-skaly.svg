@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+  <title id="title">Vznik ozvěny od skály</title>
+  <desc id="description">Člověk vyšle zvuk ke skále. Zvuk se odrazí a vrací se jako ozvěna. Vzdálenost ke skále je s, doba cesty tam a zpět je t a rychlost zvuku je c, takže c se rovná dvěma s děleno t.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#e8f4f5"/>
+      <stop offset="1" stop-color="#f8faf8"/>
+    </linearGradient>
+    <marker id="outgoing-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#d47742"/>
+    </marker>
+    <marker id="return-arrow" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+      <path d="M0 0 8 4 0 8Z" fill="#176b87"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="url(#sky)"/>
+  <text x="30" y="42" fill="#172b3a" font-size="18" font-weight="700">Způsob měření rychlosti zvuku pomocí ozvěny</text>
+  <circle cx="680" cy="72" r="29" fill="#e6b45c" opacity=".8"/>
+
+  <path d="M770 240 770 185 790 165 781 140 804 116 793 91 821 67 816 43 846 22 872 36 888 18 918 35 932 240Z" fill="#71858b"/>
+  <path d="m770 185 20-20-9-25 23-24-11-25 28-24-5-24 30-21" fill="none" stroke="#a8b7b9" stroke-width="6"/>
+  <text x="855" y="145" fill="#f3f8fa" font-size="18" font-weight="700" text-anchor="middle">skála</text>
+  <path d="M771 240h163" stroke="#53636a" stroke-width="5"/>
+  <path d="M0 240h960" stroke="#95b6a8" stroke-width="4"/>
+  <path d="M0 244h960v116H0z" fill="#d9e8dd" opacity=".55"/>
+
+  <circle cx="122" cy="117" r="23" fill="#e7b891" stroke="#53636a" stroke-width="3"/>
+  <path d="M143 111 157 117 143 122" fill="#e7b891" stroke="#53636a" stroke-width="3" stroke-linejoin="round"/>
+  <path d="M105 103c5-13 25-18 37-6l4 14-9-7-8 3-7-8-7 8-10 1Z" fill="#354d5b"/>
+  <path d="M120 140v52m0-34-24 19m24-18 27 7m-27 26-19 42m19-42 23 42" fill="none" stroke="#176b87" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M150 117q14-9 24 0m-21-13q23-16 40 0m-17 26q18 9 32 0" fill="none" stroke="#d47742" stroke-width="3" stroke-linecap="round" opacity=".8"/>
+  <circle cx="138" cy="114" r="2.5" fill="#354d5b"/>
+  <path d="M138 126q3 2 5 0" fill="none" stroke="#704d3b" stroke-width="2" stroke-linecap="round"/>
+  <path d="M185 92H742" fill="none" stroke="#d47742" stroke-width="5" marker-end="url(#outgoing-arrow)"/>
+  <text x="440" y="77" fill="#526575" font-size="16" text-anchor="middle">zvuk</text>
+  <text x="460" y="113" fill="#172b3a" font-size="20" text-anchor="middle"><tspan font-style="italic">c</tspan></text>
+
+  <path d="M742 157H185" fill="none" stroke="#176b87" stroke-width="5" marker-end="url(#return-arrow)"/>
+  <text x="460" y="151" fill="#526575" font-size="16" text-anchor="middle">ozvěna</text>
+  <text x="460" y="185" fill="#172b3a" font-size="20" text-anchor="middle"><tspan font-style="italic">c</tspan></text>
+
+  <path d="M190 271v-12m0 6h550m0-6v12" fill="none" stroke="#53636a" stroke-width="2.5"/>
+  <text x="465" y="255" fill="#172b3a" font-size="19" text-anchor="middle"><tspan font-style="italic">s</tspan></text>
+  <text x="465" y="293" fill="#526575" font-size="14" text-anchor="middle">vzdálenost ke skále</text>
+
+  <rect x="350" y="309" width="230" height="38" rx="8" fill="#fff" stroke="#c4d4d8" stroke-width="2"/>
+  <text x="465" y="335" fill="#172b3a" font-size="21" text-anchor="middle">
+    <tspan font-style="italic">c</tspan><tspan> = 2</tspan><tspan font-style="italic">s</tspan><tspan> / </tspan><tspan font-style="italic">t</tspan>
+  </text>
+  <text x="733" y="330" fill="#526575" font-size="14" text-anchor="end">doba návratu ozvěny: <tspan font-style="italic">t</tspan></text>
+</svg>

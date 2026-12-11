@@ -1,9 +1,13 @@
-const quizForm = document.querySelector("#chapter-2-quiz");
+const quizForms = document.querySelectorAll(".knowledge-check");
 
-if (quizForm) {
+quizForms.forEach((quizForm) => {
   const questionGroups = [...quizForm.querySelectorAll("fieldset")];
   const resultOutput = quizForm.querySelector("[data-quiz-result]");
   const evaluateButton = quizForm.querySelector("[data-quiz-submit]");
+
+  if (!resultOutput || !evaluateButton) {
+    return;
+  }
 
   evaluateButton.addEventListener("click", () => {
     let score = 0;
@@ -32,4 +36,4 @@ if (quizForm) {
 
     resultOutput.textContent = `Výsledek: ${score} z ${questionGroups.length} správně.`;
   });
-}
+});

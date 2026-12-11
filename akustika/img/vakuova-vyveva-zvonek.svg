@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-labelledby="title description">
+  <title id="title">Zvonek pod skleněným zvonem ve vývěvě</title>
+  <desc id="description">Elektrický zvonek je umístěn pod skleněným zvonem. Hadice vede k vývěvě, která ze zvonu odsává vzduch; s jeho úbytkem zvuk slábne.</desc>
+  <defs>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#dff4f5" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#8bcbd1" stop-opacity=".25"/>
+    </linearGradient>
+    <marker id="air-arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#d47742"/>
+    </marker>
+  </defs>
+  <rect width="960" height="360" rx="14" fill="#f3f8fa"/>
+  <path d="M250 232V147c0-57 43-91 102-91h120c59 0 102 34 102 91v85Z" fill="url(#glass)" stroke="#176b87" stroke-width="5"/>
+  <path d="M250 229h324v17H250z" fill="#a9e3ed" stroke="#176b87" stroke-width="4"/>
+  <path d="M268 235h288" stroke="#fff" stroke-width="4" opacity=".8"/>
+  <path d="M288 115c-15 30-15 71 0 101M434 112c15 31 15 73 0 104" fill="none" stroke="#fff" stroke-width="5" opacity=".8"/>
+
+  <rect x="362" y="192" width="104" height="27" rx="5" fill="#53636a"/>
+  <path d="M383 187v-20c0-26 13-43 31-43s31 17 31 43v20Z" fill="#e6b45c" stroke="#8a5e22" stroke-width="4"/>
+  <path d="M376 164h-18m106 0h18" stroke="#8a5e22" stroke-width="5" stroke-linecap="round"/>
+  <path d="M414 115v-12m0 12 14-8" stroke="#53636a" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="430" cy="105" r="5" fill="#d47742"/>
+  <path d="M349 151c-13 12-13 28 0 40m128-40c13 12 13 28 0 40" fill="none" stroke="#d47742" stroke-width="4" stroke-linecap="round" opacity=".75"/>
+  <path d="M470 237v17h48v-17" fill="none" stroke="#53636a" stroke-width="4"/>
+  <rect x="498" y="252" width="54" height="31" rx="5" fill="#dce7ea" stroke="#53636a" stroke-width="3"/>
+  <path d="M509 260h32m-32 8h32m-32 8h22" stroke="#71858b" stroke-width="2"/>
+
+  <rect x="216" y="245" width="395" height="20" rx="5" fill="#176b87"/>
+  <rect x="201" y="264" width="425" height="12" rx="4" fill="#104c63"/>
+  <path d="M253 276v18m321-18v18" stroke="#53636a" stroke-width="9" stroke-linecap="round"/>
+  <path d="M238 295h44m277 0h44" stroke="#53636a" stroke-width="7" stroke-linecap="round"/>
+
+  <path d="M602 250h105c25 0 29-20 29-37v-9" fill="none" stroke="#53636a" stroke-width="13" stroke-linecap="round"/>
+  <path d="M623 250h84c25 0 29-20 29-37v-9" fill="none" stroke="#a9e3ed" stroke-width="6" stroke-linecap="round"/>
+  <path d="M650 250h55c25 0 29-20 29-37v-9" fill="none" stroke="#d47742" stroke-width="3" marker-end="url(#air-arrow)"/>
+
+  <path d="M729 111h92v36h-92z" fill="#dce7ea" stroke="#53636a" stroke-width="4"/>
+  <path d="M744 111V91h62v20m-31-20V72m-20 0h40" fill="none" stroke="#53636a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M742 147v65h66v-65" fill="#a9e3ed" stroke="#53636a" stroke-width="4"/>
+  <path d="M751 158h48m-48 12h48m-48 12h48m-48 12h48" stroke="#6e9299" stroke-width="3"/>
+  <rect x="716" y="211" width="118" height="18" rx="5" fill="#176b87"/>
+  <path d="M731 229v17m88-17v17" stroke="#53636a" stroke-width="8" stroke-linecap="round"/>
+  <path d="M719 247h112" stroke="#53636a" stroke-width="6" stroke-linecap="round"/>
+</svg>
