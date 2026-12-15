@@ -346,6 +346,10 @@ h3 {
   background: #f2f6f8;
 }
 
+.lesson-section summary {
+  cursor: pointer;
+}
+
 .knowledge-check summary {
   font-weight: 700;
   cursor: pointer;
