@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title description">
+  <title id="title">Rozsah slyšitelných frekvencí</title>
+  <desc id="description">Na logaritmické ose frekvencí od 1 do 1 000 000 hertzů je vyznačen infrazvuk pod 20 hertzy, přibližný rozsah lidského sluchu od 20 do 20 000 hertzů a ultrazvuk nad 20 000 hertzů. Oblast přibližně nejvyšší citlivosti leží mezi 2 000 a 5 000 hertzy. Hranice slyšení se mezi lidmi liší.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#425d62"/>
+    </marker>
+  </defs>
+  <rect width="960" height="420" fill="#eaf5f5"/>
+  <text x="36" y="46" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Rozsah slyšitelných frekvencí</text>
+  <g fill="#193c42" font-family="Arial, sans-serif" text-anchor="middle">
+    <text x="540" y="95" font-size="19" font-weight="700">Oblast nejvyšší citlivosti</text>
+    <text x="540" y="121" font-size="18">přibližně 2 000 až 5 000 Hz</text>
+  </g>
+  <path d="M516.12 151V140H563.88V151 M540 151V174" fill="none" stroke="#a45a29" stroke-width="2"/>
+  <rect x="120" y="180" width="156.12" height="68" fill="#d6e5ec"/>
+  <rect x="276.12" y="180" width="360" height="68" fill="#9dd8d2"/>
+  <rect x="636.12" y="180" width="203.88" height="68" fill="#d6e5ec"/>
+  <rect x="516.12" y="180" width="47.76" height="68" fill="#e6b45c"/>
+  <g fill="#193c42" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="198" y="220">infrazvuk</text>
+    <text x="403" y="220">slyšitelný zvuk</text>
+    <text x="738" y="220">ultrazvuk</text>
+  </g>
+  <path d="M105 278H855" fill="none" stroke="#425d62" stroke-width="2" marker-end="url(#arrow)"/>
+  <path d="M120 270V287 M240 270V287 M360 270V287 M480 270V287 M600 270V287 M720 270V287 M840 270V287" fill="none" stroke="#425d62" stroke-width="2"/>
+  <path d="M276.12 248V339 M636.12 248V339" fill="none" stroke="#168b94" stroke-width="2" stroke-dasharray="5 5"/>
+  <g fill="#425d62" font-family="Arial, sans-serif" font-size="16" text-anchor="middle">
+    <text x="120" y="311">1</text>
+    <text x="240" y="311">10</text>
+    <text x="360" y="311">100</text>
+    <text x="480" y="311">1 000</text>
+    <text x="600" y="311">10 000</text>
+    <text x="720" y="311">100 000</text>
+    <text x="840" y="311">1 000 000</text>
+  </g>
+  <g fill="#146f77" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="276.12" y="365">20 Hz</text>
+    <text x="636.12" y="365">20 000 Hz</text>
+  </g>
+  <text x="480" y="401" fill="#425d62" font-family="Arial, sans-serif" font-size="17" text-anchor="middle">frekvence (Hz), logaritmické měřítko</text>
+</svg>

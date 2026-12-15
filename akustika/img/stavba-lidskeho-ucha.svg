@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Schéma stavby lidského ucha</title>
+  <desc id="description">Zleva je ušní boltec a zvukovod vedoucí k bubínku. Za ním jsou sluchové kůstky, které přenášejí kmitání do hlemýždě. Ve vnitřním uchu je také rovnovážné ústrojí; z hlemýždě vede sluchový nerv.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#a45a29"/>
+    </marker>
+  </defs>
+  <rect width="960" height="500" fill="#eaf5f5"/>
+  <text x="36" y="45" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Stavba lidského ucha</text>
+  <g fill="#425d62" font-family="Arial, sans-serif" font-size="18" font-weight="700" text-anchor="middle">
+    <text x="205" y="91">Vnější ucho</text>
+    <text x="475" y="91">Střední ucho</text>
+    <text x="735" y="91">Vnitřní ucho</text>
+  </g>
+  <path d="M390 108V125M560 108V125" fill="none" stroke="#8aa9ac" stroke-width="2"/>
+  <path d="M220 249 C202 224 207 190 190 166 C175 144 142 144 126 165 C108 189 112 221 116 249 C120 279 119 310 133 330 C146 349 170 348 185 332 C198 318 194 299 209 287 L229 278 Z" fill="#f4d0bd" stroke="#9b6551" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M179 179 C153 164 138 190 141 215 C144 230 160 239 168 250 C176 261 166 280 156 284 M162 202 C172 197 181 204 181 215 C181 227 171 231 167 237 M153 308 C166 319 177 306 178 293" fill="none" stroke="#b97e69" stroke-width="4" stroke-linecap="round"/>
+  <path d="M213 248 C258 241 309 243 380 240 L380 285 C310 280 258 282 213 277 Z" fill="#f7e4d7" stroke="#9b6551" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M379 234L390 290" fill="none" stroke="#a45a29" stroke-width="7" stroke-linecap="round"/>
+  <path d="M386 242 L411 219 Q417 213 423 220 L428 231 L449 231 L457 244 L475 244" fill="none" stroke="#786651" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M475 244 L487 234 L500 238 L500 257 L487 261 L475 250 Z" fill="none" stroke="#786651" stroke-width="5" stroke-linejoin="round"/>
+  <path d="M500 248H558" fill="none" stroke="#786651" stroke-width="5"/>
+  <path d="M507 288L558 355" fill="none" stroke="#c59c88" stroke-width="13" stroke-linecap="round"/>
+  <g fill="none" stroke="#168b94" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M586 245 C559 213 562 167 583 166 C603 165 603 195 601 222 M610 219 C599 179 613 144 634 151 C654 158 641 190 631 220 M638 223 C665 189 689 190 695 208 C701 226 679 236 659 240" stroke-width="11"/>
+    <path d="M586 245 C559 213 562 167 583 166 C603 165 603 195 601 222 M610 219 C599 179 613 144 634 151 C654 158 641 190 631 220 M638 223 C665 189 689 190 695 208 C701 226 679 236 659 240" stroke="#d7f0ef" stroke-width="4"/>
+  </g>
+  <path d="M560 250 C575 224 607 218 639 224 C678 230 701 258 696 290 C691 324 660 342 627 338 C594 335 572 314 574 286 C575 264 591 250 610 250 C630 250 646 264 645 282 C644 297 634 306 621 305 C610 304 604 296 606 286 C607 279 612 276 619 277" fill="#a9dedb" stroke="#168b94" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M694 260 C737 250 765 244 814 243 M695 273 C742 265 768 262 814 260 M692 286 C741 281 770 280 814 278" fill="none" stroke="#c99a47" stroke-width="8" stroke-linecap="round"/>
+  <path d="M32 256H96" fill="none" stroke="#a45a29" stroke-width="3" marker-end="url(#arrow)"/>
+  <text x="32" y="240" fill="#a45a29" font-family="Arial, sans-serif" font-size="16">zvuk</text>
+  <g fill="none" stroke="#71969a" stroke-width="2">
+    <path d="M82 372L142 320"/>
+    <path d="M232 421L302 282"/>
+    <path d="M357 373L385 290"/>
+    <path d="M475 164L456 225"/>
+    <path d="M735 159L670 207"/>
+    <path d="M640 415L638 341"/>
+    <path d="M808 350L780 280"/>
+  </g>
+  <g fill="#193c42" font-family="Arial, sans-serif" font-size="18">
+    <text x="36" y="389">ušní boltec</text>
+    <text x="173" y="440">zvukovod</text>
+    <text x="319" y="393">bubínek</text>
+    <text x="408" y="155">sluchové kůstky</text>
+    <text x="702" y="145">rovnovážné ústrojí</text>
+    <text x="595" y="435">hlemýžď</text>
+    <text x="760" y="369">sluchový nerv</text>
+  </g>
+</svg>

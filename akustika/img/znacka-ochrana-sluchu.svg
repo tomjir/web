@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 300" role="img" aria-labelledby="title description">
+  <title id="title">Značka ochrany sluchu</title>
+  <desc id="description">Ilustrační modrá kruhová příkazová značka s bílým symbolem osoby s mušlovými chrániči sluchu.</desc>
+  <rect width="960" height="300" fill="#eaf5f5"/>
+  <circle cx="480" cy="150" r="112" fill="#1456a0"/>
+  <path d="M436 154V142C436 113 455 97 480 97S524 113 524 142V154" fill="none" stroke="#fff" stroke-width="10" stroke-linecap="round"/>
+  <rect x="425" y="143" width="19" height="48" rx="7" fill="#fff"/>
+  <rect x="516" y="143" width="19" height="48" rx="7" fill="#fff"/>
+  <circle cx="480" cy="150" r="32" fill="#fff"/>
+  <path d="M431 221C434 195 453 183 480 183S526 195 529 221Z" fill="#fff"/>
+  <text x="480" y="290" fill="#193c42" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">Používejte ochranu sluchu</text>
+</svg>
