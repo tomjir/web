@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" role="img" aria-labelledby="title description">
+  <title id="title">Lom zvukové vlny na rozhraní prostředí</title>
+  <desc id="description">Zvuková vlna přichází šikmo shora a přechází do prostředí, v němž se šíří rychleji. Úhel dopadu alfa a úhel lomu beta se měří od kolmice k rozhraní. Paprsek se odklání od kolmice a vlnoplochy jsou ve druhém prostředí dále od sebe. Frekvence se nemění.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#245f68"/>
+    </marker>
+  </defs>
+  <rect width="960" height="205" fill="#eaf5f5"/>
+  <rect y="205" width="960" height="195" fill="#d5eaea"/>
+  <text x="36" y="46" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Lom zvukové vlny</text>
+  <g font-family="Arial, sans-serif" font-size="19" fill="#193c42">
+    <text x="36" y="105" font-weight="700">Vzduch</text>
+    <text x="36" y="135">rychlost <tspan font-family="Georgia, serif" font-style="italic">c</tspan>₁</text>
+    <text x="36" y="282" font-weight="700">Voda</text>
+    <text x="36" y="312">rychlost <tspan font-family="Georgia, serif" font-style="italic">c</tspan>₂ &gt; <tspan font-family="Georgia, serif" font-style="italic">c</tspan>₁</text>
+  </g>
+  <path d="M0 205H960" fill="none" stroke="#71969a" stroke-width="2"/>
+  <text x="760" y="195" fill="#425d62" font-family="Arial, sans-serif" font-size="17">rozhraní prostředí</text>
+  <path d="M440 65V370" fill="none" stroke="#8aa9ac" stroke-width="2" stroke-dasharray="7 7"/>
+  <g fill="none" stroke="#168b94" stroke-width="4" stroke-linecap="round">
+    <path d="M341 123L389 87M371 163L419 127M401 203L449 167"/>
+    <path d="M458 261L498 216M505 302L545 257M552 344L592 299"/>
+  </g>
+  <path d="M350 85L440 205L576 325" fill="none" stroke="#245f68" stroke-width="3" stroke-linejoin="round" marker-end="url(#arrow)"/>
+  <path d="M374 117L398 149" fill="none" stroke="#245f68" stroke-width="3" marker-end="url(#arrow)"/>
+  <g fill="none" stroke="#a45a29" stroke-width="2">
+    <path d="M413 169A45 45 0 0 1 440 160"/>
+    <path d="M440 250A45 45 0 0 0 473.75 234.76"/>
+  </g>
+  <g fill="#a45a29" font-family="Georgia, serif" font-size="22" font-style="italic">
+    <text x="411" y="157">α</text>
+    <text x="446" y="278">β</text>
+  </g>
+  <g fill="#425d62" font-family="Arial, sans-serif" font-size="18">
+    <text x="650" y="112">směr šíření</text>
+    <text x="650" y="138">vlnoplochy</text>
+    <text x="650" y="292">frekvence se nemění</text>
+    <text x="650" y="320"><tspan font-family="Georgia, serif" font-style="italic">f</tspan>₂ = <tspan font-family="Georgia, serif" font-style="italic">f</tspan>₁</text>
+  </g>
+  <path d="M810 106H865" fill="none" stroke="#245f68" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M810 132H865" fill="none" stroke="#168b94" stroke-width="4" stroke-linecap="round"/>
+</svg>

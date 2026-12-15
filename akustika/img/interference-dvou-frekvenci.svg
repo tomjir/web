@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 340" role="img" aria-labelledby="title description">
+  <title id="title">Interference dvou různých frekvencí</title>
+  <desc id="description">Tři grafy vedle sebe znázorňují dvě sinusové složky a jejich součet. Mezi grafy jsou znaménka plus a rovná se. Druhá složka má jedenapůlkrát vyšší frekvenci než první. Všechny grafy zobrazují stejný časový interval a používají stejné měřítko výchylek.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto">
+      <path d="M0 0L10 5L0 10Z" fill="#425d62"/>
+    </marker>
+  </defs>
+  <style>
+    .waveforms > path { vector-effect: non-scaling-stroke; }
+    .waveforms > path:nth-child(1) { transform: matrix(.32, 0, 0, 1, -12.6, 70); }
+    .waveforms > path:nth-child(2) { transform: matrix(.32, 0, 0, 1, 307.4, -60); }
+    .waveforms > path:nth-child(3) { transform: matrix(.32, 0, 0, 1, 627.4, -200); }
+  </style>
+  <rect width="960" height="340" fill="#eaf5f5"/>
+  <text x="36" y="46" fill="#193c42" font-family="Arial, sans-serif" font-size="25" font-weight="700">Skládání dvou frekvencí</text>
+  <g fill="none" stroke="#8aa9ac" stroke-width="1.5" stroke-dasharray="6 6">
+    <path d="M45 190H275M365 190H595M685 190H915"/>
+    <path d="M45 125V255M365 125V255M685 125V255"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="18">
+    <text x="160" y="90" fill="#146f77" font-weight="700" text-anchor="middle">Složka 1</text>
+    <text x="160" y="114" fill="#425d62" text-anchor="middle">frekvence <tspan font-family="Georgia, serif" font-style="italic">f</tspan>₁</text>
+    <text x="480" y="90" fill="#a45a29" font-weight="700" text-anchor="middle">Složka 2</text>
+    <text x="480" y="114" fill="#425d62" text-anchor="middle">frekvence <tspan font-family="Georgia, serif" font-style="italic">f</tspan>₂</text>
+    <text x="800" y="90" fill="#193c42" font-weight="700" text-anchor="middle">Součet</text>
+    <text x="800" y="114" fill="#425d62" text-anchor="middle">složek 1 a 2</text>
+  </g>
+  <g class="waveforms" fill="none" stroke-linecap="round" stroke-linejoin="round" stroke-width="4">
+    <path stroke="#168b94" d="M180 120.0 L195 112.8 L210 106.0 L225 100.2 L240 95.8 L255 93.0 L270 92.0 L285 93.0 L300 95.8 L315 100.2 L330 106.0 L345 112.8 L360 120.0 L375 127.2 L390 134.0 L405 139.8 L420 144.2 L435 147.0 L450 148.0 L465 147.0 L480 144.2 L495 139.8 L510 134.0 L525 127.2 L540 120.0 L555 112.8 L570 106.0 L585 100.2 L600 95.8 L615 93.0 L630 92.0 L645 93.0 L660 95.8 L675 100.2 L690 106.0 L705 112.8 L720 120.0 L735 127.2 L750 134.0 L765 139.8 L780 144.2 L795 147.0 L810 148.0 L825 147.0 L840 144.2 L855 139.8 L870 134.0 L885 127.2 L900 120.0"/>
+    <path stroke="#bd6a32" d="M180 250.0 L195 239.3 L210 230.2 L225 224.1 L240 222.0 L255 224.1 L270 230.2 L285 239.3 L300 250.0 L315 260.7 L330 269.8 L345 275.9 L360 278.0 L375 275.9 L390 269.8 L405 260.7 L420 250.0 L435 239.3 L450 230.2 L465 224.1 L480 222.0 L495 224.1 L510 230.2 L525 239.3 L540 250.0 L555 260.7 L570 269.8 L585 275.9 L600 278.0 L615 275.9 L630 269.8 L645 260.7 L660 250.0 L675 239.3 L690 230.2 L705 224.1 L720 222.0 L735 224.1 L750 230.2 L765 239.3 L780 250.0 L795 260.7 L810 269.8 L825 275.9 L840 278.0 L855 275.9 L870 269.8 L885 260.7 L900 250.0"/>
+    <path stroke="#193c42" d="M180 390.0 L195 372.0 L210 356.2 L225 344.3 L240 337.8 L255 337.1 L270 342.2 L285 352.2 L300 365.8 L315 380.9 L330 395.8 L345 408.6 L360 418.0 L375 423.1 L390 423.8 L405 420.5 L420 414.2 L435 406.3 L450 398.2 L465 391.2 L480 386.2 L495 383.9 L510 384.2 L525 386.5 L540 390.0 L555 393.5 L570 395.8 L585 396.1 L600 393.8 L615 388.8 L630 381.8 L645 373.7 L660 365.8 L675 359.5 L690 356.2 L705 356.9 L720 362.0 L735 371.4 L750 384.2 L765 399.1 L780 414.2 L795 427.8 L810 437.8 L825 442.9 L840 442.2 L855 435.7 L870 423.8 L885 408.0 L900 390.0"/>
+  </g>
+  <g fill="#193c42" font-family="Arial, sans-serif" font-size="36" text-anchor="middle">
+    <text x="320" y="202">+</text>
+    <text x="640" y="202">=</text>
+  </g>
+  <path d="M45 275H275M365 275H595M685 275H915" fill="none" stroke="#425d62" stroke-width="2" marker-end="url(#arrow)"/>
+  <g fill="#425d62" font-family="Arial, sans-serif" font-size="18" text-anchor="middle">
+    <text x="160" y="302">čas</text>
+    <text x="480" y="302">čas</text>
+    <text x="800" y="302">čas</text>
+  </g>
+</svg>
