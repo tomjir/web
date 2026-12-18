@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Sonar a navigace</title>
+  <desc id="description">Loď vysílá ultrazvukový pulz směrem k mořskému dnu a odrazům od ryb nebo překážek. Čas návratu pulzu slouží k určení vzdálenosti podle vztahu d rovná se c krát t děleno dvěma.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf6f6"/>
+      <stop offset="1" stop-color="#dbecef"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#91b9c6"/>
+      <stop offset="1" stop-color="#527c8c"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="500" rx="14" fill="url(#sky)"/>
+  <text x="30" y="42" fill="#172b3a" font-size="20" font-weight="700">Sonar a navigace</text>
+  <text x="30" y="68" fill="#526575" font-size="15">Měření vzdálenosti podle doby návratu ultrazvukového pulzu</text>
+
+  <rect x="0" y="134" width="960" height="366" fill="url(#water)"/>
+
+  <g transform="translate(85 88)">
+    <path d="M0 52h210l-28 36H28Z" fill="#f2d2b0" stroke="#53636a" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="56" y="12" width="98" height="40" rx="4" fill="#dcebea" stroke="#53636a" stroke-width="4"/>
+    <rect x="80" y="-18" width="12" height="30" fill="#53636a"/>
+    <rect x="62" y="-18" width="48" height="9" rx="4" fill="#53636a"/>
+    <rect x="145" y="25" width="32" height="27" rx="3" fill="#83abb6" stroke="#53636a" stroke-width="3"/>
+  </g>
+
+  <rect x="170" y="176" width="76" height="25" rx="12" fill="#354d5b" stroke="#172b3a" stroke-width="4"/>
+  <ellipse cx="208" cy="201" rx="29" ry="12" fill="#d47742" stroke="#7a4d31" stroke-width="3"/>
+  <text x="208" y="230" fill="#eef7f8" font-size="15" text-anchor="middle">sonarová sonda</text>
+
+  <text x="238" y="330" fill="#fff3dc" font-size="15">vyslaný pulz</text>
+
+
+  <path d="M0 422q95-24 170 3t150-8t165 12t155-14t155 5t165-12v92H0Z" fill="#7c745f" stroke="#53636a" stroke-width="4"/>
+  <path d="M0 438q95-18 170 6t150-10t165 12t155-10t155 8t165-14" fill="none" stroke="#a6a06f" stroke-width="5"/>
+
+  <g fill="none" stroke="#d47742" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M208 213l-126 205"/>
+    <path d="M78 405l4 13 12-7"/>
+    <path d="M208 213l126 205"/>
+    <path d="M322 411l12 7 4-13"/>
+  </g>
+
+
+  <g transform="translate(430 350)">
+    <ellipse cx="53" cy="24" rx="53" ry="23" fill="#d47742" stroke="#7a4d31" stroke-width="3"/>
+    <path d="M93 24l33-22v44Z" fill="#d47742" stroke="#7a4d31" stroke-width="3"/>
+    <circle cx="28" cy="18" r="4" fill="#172b3a"/>
+  </g>
+  <text x="483" y="326" fill="#eef7f8" font-size="15" text-anchor="middle">ryba</text>
+
+  <g transform="translate(650 360)">
+    <rect x="0" y="42" width="112" height="32" rx="5" fill="#354d5b" stroke="#172b3a" stroke-width="3"/>
+    <path d="M112 42l34-20v72l-34-20Z" fill="#354d5b" stroke="#172b3a" stroke-width="3"/>
+  </g>
+  <text x="704" y="344" fill="#eef7f8" font-size="15" text-anchor="middle">překážka</text>
+
+  <g transform="translate(610 92)">
+    <rect width="290" height="112" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#c4d4d8" stroke-width="2"/>
+    <text x="18" y="30" fill="#172b3a" font-size="16" font-weight="700">Výpočet vzdálenosti</text>
+    <text x="18" y="57" fill="#526575" font-size="15">Pulz urazí cestu tam a zpět.</text>
+    <text x="18" y="89" fill="#172b3a" font-size="21" text-anchor="start">
+      <tspan font-style="italic">d</tspan><tspan> = </tspan><tspan font-style="italic">ct</tspan><tspan> / 2</tspan>
+    </text>
+  </g>
+
+  <line x1="208" y1="213" x2="208" y2="418" fill="none" stroke="#526575" stroke-width="2" stroke-dasharray="8 8"/>
+  <path d="M196 402v16h24" fill="none" stroke="#526575" stroke-width="2"/>
+  <text x="232" y="412" fill="#eef7f8" font-size="14">hloubka d</text>
+
+  <text x="480" y="482" fill="#e9f4f6" font-size="14" text-anchor="middle">Sonda měří vzdálenost objektu i hloubku podle doby příchodu odraženého pulzu.</text>
+</svg>
