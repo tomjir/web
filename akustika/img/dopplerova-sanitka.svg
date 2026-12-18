@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Dopplerův jev u sanitky</title>
+  <desc id="description">Sanitka jede rychlostí v doleva a houká sirénou. Před vozidlem je zvuková vlna s kratší periodou, větší frekvencí a menší vlnovou délkou. Za vozidlem je vlna s delší periodou, nižší frekvencí a větší vlnovou délkou.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf6f6"/>
+      <stop offset="1" stop-color="#f8faf8"/>
+    </linearGradient>
+    <marker id="moveArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0 9 4 0 8Z" fill="#176b87"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="500" rx="14" fill="url(#background)"/>
+  <text x="30" y="42" fill="#172b3a" font-size="20" font-weight="700">Dopplerův jev – pohybující se siréna</text>
+
+  <text x="245" y="95" fill="#172b3a" font-size="17" font-weight="700" text-anchor="middle">Pozorovatel před vozidlem</text>
+  <circle cx="245" cy="145" r="18" fill="#e1b68f" stroke="#53636a" stroke-width="3"/>
+  <path d="M245 163v43m0-23-20 24m20-24 20 24m-20 22-16 27m16-27 16 27" fill="none" stroke="#53636a" stroke-width="7" stroke-linecap="round"/>
+  <text x="245" y="277" fill="#526575" font-size="15" text-anchor="middle">vyšší frekvence</text>
+  <text x="245" y="300" fill="#172b3a" font-size="17" text-anchor="middle"><tspan font-style="italic">f</tspan><tspan baseline-shift="super" font-size="12">′</tspan><tspan> &gt; </tspan><tspan font-style="italic">f</tspan></text>
+  <text x="245" y="323" fill="#526575" font-size="14" text-anchor="middle">před vozidlem</text>
+
+  <g fill="none" stroke="#176b87" stroke-width="4">
+    <path d="M637 130q32-22 64 0t64 0t64 0"/>
+    <path d="M637 152q32-22 64 0t64 0t64 0"/>
+  </g>
+  <text x="733" y="105" fill="#176b87" font-size="15" text-anchor="middle">delší perioda T″</text>
+
+  <g transform="translate(390 188)">
+    <rect x="108" y="24" width="176" height="82" rx="12" fill="#f5f5f1" stroke="#53636a" stroke-width="4"/>
+    <path d="M108 24H38L0 106h108Z" fill="#dcebea" stroke="#53636a" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="34" y="48" width="42" height="24" fill="#83abb6" stroke="#53636a" stroke-width="3"/>
+    <circle cx="246" cy="106" r="20" fill="#354d5b"/>
+    <circle cx="66" cy="106" r="20" fill="#354d5b"/>
+    <circle cx="246" cy="106" r="8" fill="#d4d8d7"/>
+    <circle cx="66" cy="106" r="8" fill="#d4d8d7"/>
+    <rect x="45" y="45" width="86" height="40" rx="4" fill="#ffffff" stroke="#53636a" stroke-width="3"/>
+    <path d="M73 65h30m-15-15v30" stroke="#d47742" stroke-width="8" stroke-linecap="round"/>
+    <rect x="137" y="5" width="36" height="20" rx="4" fill="#176b87" stroke="#53636a" stroke-width="3"/>
+    <path d="M145 5v-18m10 18v-18" stroke="#176b87" stroke-width="5"/>
+  </g>
+  <text x="489" y="329" fill="#172b3a" font-size="17" font-weight="700" text-anchor="middle">SANITKA</text>
+
+  <line x1="682" y1="270" x2="582" y2="270" stroke="#176b87" stroke-width="5" marker-end="url(#moveArrow)"/>
+  <text x="632" y="250" fill="#172b3a" font-size="17" text-anchor="middle"><tspan font-style="italic">v</tspan></text>
+
+  <g fill="none" stroke="#d47742" stroke-width="4">
+    <path d="M315 130q24-22 48 0t48 0t48 0t48 0"/>
+    <path d="M315 152q24-22 48 0t48 0t48 0t48 0"/>
+  </g>
+  <text x="410" y="105" fill="#a95732" font-size="15" text-anchor="middle">kratší perioda T′</text>
+
+  <text x="815" y="95" fill="#172b3a" font-size="17" font-weight="700" text-anchor="middle">Pozorovatel za vozidlem</text>
+  <circle cx="815" cy="145" r="18" fill="#e1b68f" stroke="#53636a" stroke-width="3"/>
+  <path d="M815 163v43m0-23-20 24m20-24 20 24m-20 22-16 27m16-27 16 27" fill="none" stroke="#53636a" stroke-width="7" stroke-linecap="round"/>
+  <text x="815" y="277" fill="#526575" font-size="15" text-anchor="middle">nižší frekvence</text>
+  <text x="815" y="300" fill="#172b3a" font-size="17" text-anchor="middle"><tspan font-style="italic">f</tspan><tspan baseline-shift="super" font-size="12">″</tspan><tspan> &lt; </tspan><tspan font-style="italic">f</tspan></text>
+  <text x="815" y="323" fill="#526575" font-size="14" text-anchor="middle">za vozidlem</text>
+
+  <g transform="translate(80 350)">
+    <rect width="800" height="112" rx="8" fill="#ffffff" fill-opacity="0.94" stroke="#c4d4d8" stroke-width="2"/>
+    <text x="20" y="30" fill="#172b3a" font-size="16" font-weight="700">Porovnání period</text>
+    <text x="20" y="58" fill="#526575" font-size="15">Před vozidlem:</text>
+    <text x="155" y="58" fill="#172b3a" font-size="17"><tspan font-style="italic">T</tspan><tspan baseline-shift="super" font-size="12">′</tspan><tspan> = (</tspan><tspan font-style="italic">c</tspan><tspan> − </tspan><tspan font-style="italic">v</tspan><tspan>) / </tspan><tspan font-style="italic">cf</tspan></text>
+    <text x="20" y="86" fill="#526575" font-size="15">Za vozidlem:</text>
+    <text x="155" y="86" fill="#172b3a" font-size="17"><tspan font-style="italic">T</tspan><tspan baseline-shift="super" font-size="12">″</tspan><tspan> = (</tspan><tspan font-style="italic">c</tspan><tspan> + </tspan><tspan font-style="italic">v</tspan><tspan>) / </tspan><tspan font-style="italic">cf</tspan></text>
+  </g>
+
+  <text x="480" y="487" fill="#526575" font-size="14" text-anchor="middle">Vlivem pohybu zdroje se vlny před sanitkou zkrátí a za sanitkou roztáhnou.</text>
+</svg>

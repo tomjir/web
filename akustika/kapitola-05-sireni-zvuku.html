@@ -32,8 +32,9 @@
               <li><a href="#s-5-2">5.2 Odraz zvuku</a></li>
               <li><a href="#s-5-3">5.3 Lom zvuku</a></li>
               <li><a href="#s-5-4">5.4 Difrakce a interference</a></li>
-              <li><a href="#s-5-5">5.5 Ozvěna a dozvuk</a></li>
-              <li><a href="#s-5-6">5.6 Pohlcování zvuku materiály</a></li>
+              <li><a href="#s-5-5">5.5 Dopplerův jev</a></li>
+              <li><a href="#s-5-6">5.6 Ozvěna a dozvuk</a></li>
+              <li><a href="#s-5-7">5.7 Pohlcování zvuku materiály</a></li>
             </ul>
           </li>
           <li><a class="chapter-link" href="kapitola-06-lidsky-sluch.html">6. Lidský sluch</a>
@@ -158,7 +159,39 @@
           </figure>
         </section>
         <section class="lesson-section" id="s-5-5">
-          <h2>5.5 Ozvěna a dozvuk</h2>
+          <h2>5.5 Dopplerův jev</h2>
+          <p>
+            Dopplerův jev je změna frekvence zvuku, kterou pozorovatel zaznamená při vzájemném
+            pohybu zdroje zvuku a pozorovatele. Frekvence se zvýší, když se zdroj nebo pozorovatel
+            přibližují, a sníží, když se od sebe vzdalují. Na změně frekvence se nemusí měnit
+            rychlost zvuku: ta je dána vlastnostmi prostředí.
+          </p>
+          <p>
+            Je-li zdroj zvuku v klidném vzduchu a pohybuje se rychlostí <var>v</var>,
+            platí pro stacionárního pozorovatele před zdrojem:
+          </p>
+          <p class="equation" role="math" aria-label="Přijatá frekvence se rovná vyslané frekvenci krát rychlost zvuku děleno rychlost zvuku mínus rychlost zdroje">
+            <var>f</var>' = <span class="fraction" aria-hidden="true"><span><var>cf</var></span><span><var>c</var> − <var>v</var></span></span>
+          </p>
+          <p>
+            Vzorec platí, když zdroj míří směrem k pozorovateli. Při pohybu zdroje pryč se místo
+            rozdílu <var>c</var> − <var>v</var> ve jmenovateli použije součet
+            <var>c</var> + <var>v</var>. Je-li pozorovatel také v pohybu, je nutné
+            započítat jeho relativní pohyb vůči prostředí. 
+            Nadzvuková rychlost může vytvořit Machův kužel a rázovou vlnu.
+          </p>
+          <p>
+            Dopplerův jev se dá pozorovat například u sirény sanitky, 
+            nebo využít při měření rychlosti dopravy Dopplerovským radarem 
+            nebo pro zkoumání proudění krevní tekutiny ultrazvukem.
+            V těchto případech se měří změna frekvence zpětně odražených nebo přijatých signálů.
+          </p>
+          <figure class="illustration illustration--fluid">
+            <img src="img/dopplerova-sanitka.svg" alt="Sanitka jede rychlostí v doleva a houká sirénou. Před vozidlem je sinusová vlna s kratší periodou a vyšší frekvencí, za vozidlem je vlna s delší periodou a nižší frekvencí." width="960" height="500">
+          </figure>
+        </section>
+        <section class="lesson-section" id="s-5-6">
+          <h2>5.6 Ozvěna a dozvuk</h2>
           <p>
             Ozvěna je odražený zvuk, který slyšíme odděleně od původního zvuku. Abychom ji
             rozlišili, musí odraz dorazit s dostatečným zpožděním; záleží přitom i na délce
@@ -177,8 +210,8 @@
             <img src="img/ozvena-od-skaly.svg" alt="Odraz zvuku od skály, který se vrací zpět k posluchači jako ozvěna." width="960" height="400">
           </figure>
         </section>
-        <section class="lesson-section" id="s-5-6">
-          <h2>5.6 Pohlcování zvuku materiály</h2>
+        <section class="lesson-section" id="s-5-7">
+          <h2>5.7 Pohlcování zvuku materiály</h2>
           <p>
             Při dopadu zvuku na materiál se část energie odrazí, část projde dál a část se pohltí.
             Pohlcená energie se převážně mění na teplo. Porézní materiály, například minerální vata,
@@ -219,6 +252,12 @@
               <label><input type="radio" name="q5-6"> Ozvěna vzniká pouze ve vakuu.</label>
               <label><input type="radio" name="q5-6" data-correct="true"> Ozvěnu slyšíme jako odraz oddělený od původního zvuku.</label>
               <label><input type="radio" name="q5-6"> Dozvuk nevzniká odrazem zvuku.</label>
+            </fieldset>
+            <fieldset>
+              <legend>5. Co se stane s frekvencí zvuku, když se zdroj přibližuje k nehybnému pozorovateli?</legend>
+              <label><input type="radio" name="q5-7" data-correct="true"> Zdánlivá frekvence se zvýší.</label>
+              <label><input type="radio" name="q5-7"> Zdánlivá frekvence se vždy sníží.</label>
+              <label><input type="radio" name="q5-7"> Rychlost zvuku ve vzduchu se okamžitě zvýší.</label>
             </fieldset>
             <button class="knowledge-check__submit" type="button" data-quiz-submit>Vyhodnotit test</button>
             <p class="knowledge-check__result" data-quiz-result aria-live="polite"></p>
@@ -266,6 +305,21 @@
               od kolmice odkloní. Úhel dopadu 10° je menší než mezní úhel přibližně 13°,
               a proto nedochází k úplnému odrazu.
             </p>
+          </details>
+          <h3>3. Dopplerův jev u přibližujícího se zdroje</h3>
+          <p>
+            Sanita vydává tón o frekvenci 500&nbsp;Hz a přibližuje se k nehybnému pozorovateli
+            rychlostí 25&nbsp;m/s. Rychlost zvuku ve vzduchu je 343&nbsp;m/s.
+            Jakou frekvenci uslyší pozorovatel před vozidlem?
+          </p>
+          <details>
+            <summary>Zobrazit řešení</summary>
+            <p>Zdroj se přibližuje, proto použijeme vztah se jmenovatelem <var>c</var> − <var>v</var>:</p>
+            <p class="equation" role="math" aria-label="Přijatá frekvence je 343 krát 500 děleno 343 minus 25, přibližně 539 hertzů">
+              <var>f</var>' = <span class="fraction" aria-hidden="true"><span>343 · 500</span><span>343 − 25</span></span>
+              ≈ 539&nbsp;Hz
+            </p>
+            <p>Pozorovatel uslyší přibližně 539&nbsp;Hz. Frekvence je vyšší než vyslaných 500&nbsp;Hz.</p>
           </details>
         </section>
       </main>
