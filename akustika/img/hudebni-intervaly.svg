@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Základní hudební intervaly a frekvenční poměry</title>
+  <desc id="description">Porovnání základního tónu s oktávou v poměru dva ku jedné, kvintou tři ku dvěma, kvartou čtyři ku třem a velkou tercií pět ku čtyřem.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf6f6"/>
+      <stop offset="1" stop-color="#f8faf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="960" height="500" rx="14" fill="url(#background)"/>
+  <text x="30" y="42" fill="#172b3a" font-size="20" font-weight="700">Základní hudební intervaly</text>
+  <text x="30" y="68" fill="#526575" font-size="15">Čistý poměr frekvencí <tspan font-style="italic">f₂</tspan> : <tspan font-style="italic">f₁</tspan></text>
+
+  <g transform="translate(52 112)">
+    <rect width="856" height="58" rx="8" fill="#ffffff" stroke="#c4d4d8" stroke-width="2"/>
+    <text x="22" y="36" fill="#526575" font-size="17">Základní tón</text>
+    <rect x="210" y="14" width="190" height="30" rx="5" fill="#176b87"/>
+    <text x="305" y="35" fill="#ffffff" font-size="17" text-anchor="middle"><tspan font-style="italic">f₁</tspan></text>
+    <text x="834" y="36" fill="#172b3a" font-size="17" text-anchor="end">poměr 1:1</text>
+  </g>
+
+  <g transform="translate(52 196)">
+    <text x="0" y="25" fill="#172b3a" font-size="18" font-weight="700">Oktáva</text>
+    <rect x="210" y="0" width="190" height="38" rx="5" fill="#176b87"/>
+    <rect x="400" y="0" width="190" height="38" rx="5" fill="#d47742"/>
+    <text x="305" y="25" fill="#ffffff" font-size="16" text-anchor="middle"><tspan font-style="italic">f₁</tspan></text>
+    <text x="495" y="25" fill="#172b3a" font-size="16" text-anchor="middle"><tspan font-style="italic">2f₁</tspan></text>
+    <text x="834" y="25" fill="#172b3a" font-size="19" font-weight="700" text-anchor="end">2:1</text>
+  </g>
+
+  <g transform="translate(52 266)">
+    <text x="0" y="25" fill="#172b3a" font-size="18" font-weight="700">Kvinta</text>
+    <rect x="210" y="0" width="190" height="38" rx="5" fill="#176b87"/>
+    <rect x="400" y="0" width="285" height="38" rx="5" fill="#66a685"/>
+    <text x="305" y="25" fill="#ffffff" font-size="16" text-anchor="middle"><tspan font-style="italic">f₁</tspan></text>
+    <text x="542" y="25" fill="#172b3a" font-size="16" text-anchor="middle"><tspan>1,5</tspan><tspan font-style="italic">f₁</tspan></text>
+    <text x="834" y="25" fill="#172b3a" font-size="19" font-weight="700" text-anchor="end">3:2</text>
+  </g>
+
+  <g transform="translate(52 336)">
+    <text x="0" y="25" fill="#172b3a" font-size="18" font-weight="700">Kvarta</text>
+    <rect x="210" y="0" width="190" height="38" rx="5" fill="#176b87"/>
+    <rect x="400" y="0" width="253" height="38" rx="5" fill="#8aa7c2"/>
+    <text x="305" y="25" fill="#ffffff" font-size="16" text-anchor="middle"><tspan font-style="italic">f₁</tspan></text>
+    <text x="526" y="25" fill="#172b3a" font-size="16" text-anchor="middle"><tspan>1,333</tspan><tspan font-style="italic">f₁</tspan></text>
+    <text x="834" y="25" fill="#172b3a" font-size="19" font-weight="700" text-anchor="end">4:3</text>
+  </g>
+
+  <g transform="translate(52 406)">
+    <text x="0" y="25" fill="#172b3a" font-size="18" font-weight="700">Velká tercie</text>
+    <rect x="210" y="0" width="190" height="38" rx="5" fill="#176b87"/>
+    <rect x="400" y="0" width="237" height="38" rx="5" fill="#c8a4c9"/>
+    <text x="305" y="25" fill="#ffffff" font-size="16" text-anchor="middle"><tspan font-style="italic">f₁</tspan></text>
+    <text x="518" y="25" fill="#172b3a" font-size="16" text-anchor="middle"><tspan>1,25</tspan><tspan font-style="italic">f₁</tspan></text>
+    <text x="834" y="25" fill="#172b3a" font-size="19" font-weight="700" text-anchor="end">5:4</text>
+  </g>
+
+  <text x="480" y="477" fill="#526575" font-size="14" text-anchor="middle">Jednoduchý poměr znamená větší harmonické souznění.</text>
+</svg>

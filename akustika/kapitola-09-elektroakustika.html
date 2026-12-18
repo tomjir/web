@@ -56,39 +56,116 @@
       <main class="content" id="main">
         <p class="eyebrow">Učebnice akustiky · kapitola 9</p>
         <h1>9. Elektroakustika</h1>
-        <p class="chapter-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vitae justo at lectus posuere consequat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+        <p class="chapter-intro">
+          Elektroakustika popisuje přenos zvuku přes mikrofony, zesilovače, reproduktory a digitální
+          systémy. Při každé přeměně se může signál zesílit, zkreslit nebo zhoršit vlivem šumu.
+          Dobrý audio systém proto musí být správně navržený i nastavený jako celek.
+        </p>
         <section class="lesson-section" id="s-9-1">
           <h2>9.1 Přeměna zvuku na elektrický signál</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration illustration--wide" role="img" aria-label="Ilustrační plocha k tématu 9.1 Přeměna zvuku na elektrický signál"></figure>
+          <p>
+            Mikrofon mění změny akustického tlaku na elektrický signál. 
+            Kondenzátorový mikrofon využívá změnu kapacity, 
+            dynamický mikrofon indukční napětí 
+            a piezoelektrický převodník elektrické náboje vznikající deformací materiálu.
+            Bez ohledu na princip musí převodník zachovat časový 
+            a frekvenční průběh co nejvěrněji.
+          </p>
+          <p>
+            Na druhé straně reproduktor mění elektrický signál zpět na mechanické kmitání membrány 
+            a odtud na zvukovou vlnu. Oba převodníky jsou z hlediska podmínek přenosu popisovány citlivostí,
+            frekvenční charakteristikou, směrovostí a zkreslením.
+          </p>
+          <figure class="illustration illustration--fluid">
+            <img src="img/dynamicky-mikrofon.svg" alt="Schéma dynamického mikrofonu: zvukové vlny rozkmitají membránu, pohyb cívky v magnetickém poli indukuje elektrické napětí a signál se vede ke svorkám mikrofonu." width="960" height="500">
+          </figure>
         </section>
         <section class="lesson-section" id="s-9-2">
           <h2>9.2 Mikrofony</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Mikrofony se rozlišují podle směrové charakteristiky. 
+            Omnidirekční mikrofon snímá zvuk přibližně ze všech stran, 
+            kardioidní mikrofon má největší citlivost zepředu a tlumí zvuk zezadu.
+            Výběr vhodného prvku záleží na zdroji, který má snímat,
+            vzdálenosti a předpokládaném nežádoucím okolním hluku.
+          </p>
+          <p>
+            Kvalitní nastavení mikrofonu předpokládá určit vhodnou vzdálenost, 
+            úhel i ochranu proti větru nebo vibracím. 
+            Příliš blízké umístění může zesilovat nízké frekvence blízkým mikrofonním efektem. 
+            Ve studiu se proto používá více převodníků, režimů a míst k dosažení požadované kvality.
+          </p>
         </section>
         <section class="lesson-section" id="s-9-3">
           <h2>9.3 Reproduktory</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Reproduktorová membrána vytváří zvuk pohybem vzduchu.
+            Nízké frekvence zpravidla reprodukuje větší basový reproduktor,
+            střední pásmo středový a vysoké vysokotónový.
+            Rozdělení signálu provádí filtr křížové cesty. 
+            Ve vyšších systémech může být více reproduktorů stejného typu 
+            rozděleno do vícekanálového pole.
+          </p>
+          <p>
+            Akustická vlastnost místnosti má zásadný vliv na výsledný zvuk.
+            Odrazy mohou zesilovat i zeslabovat frekvence, ve velkých místnostech dokonce vytvářet ozvěny.
+            Proto se reproduktory umisťují mimo rohy a podle geometrie posluchové polohy. 
+          </p>
         </section>
         <section class="lesson-section" id="s-9-4">
           <h2>9.4 Zesilovače</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 9.4 Zesilovače"></figure>
+          <p>
+            Zesilovač zvyšuje napětí, proud nebo výkon elektrického signálu.
+            Jeho výstup musí odpovídat impedanci a výkonové odolnosti reproduktoru.
+            Špatná volba může vést ke zkreslení, přehřátí nebo poškození reproduktoru.
+          </p>
+          <p>
+            Hlavními parametry jsou zesílení, kmitočtová charakteristika, harmonické zkreslení,
+            šum a odstup signálu od šumu. Lineární zesilovač nemění poměr frekvencí,
+            ale digitální analogové převodníky mohou také mít omezení v dynamice a přenosové kvalitě.
+          </p>
         </section>
         <section class="lesson-section" id="s-9-5">
           <h2>9.5 Digitální záznam zvuku</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Při analogově-digitálním převodu se signál vzorkuje v rovnoměrných časových okamžicích
+            a každý vzorek se zaokrouhlí na danou bitovou hloubku. 
+            Vzorkovací frekvence musí podle Nyquistova kritéria být alespoň dvakrát větší
+            než nejvyšší zaznamenávaná frekvence.
+          </p>
+          <p>
+            Časté formáty jsou 44,1&nbsp;kHz/16&nbsp;bitů nebo 48&nbsp;kHz/24&nbsp;bitů.
+            Zvětšení vzorkovací frekvence snižuje hranici frekvenčního pásma,
+            větší bitová hloubka zvyšuje teoretický dynamický rozsah a snižuje kvantizační šum.
+            Výsledný hudební soubor lze zkomprimovat bez ztráty (FLAC, WAV) nebo se ztrátou (MP3, AAC),
+            například při streamování.
+          </p>
         </section>
         <section class="lesson-section" id="s-9-6">
           <h2>9.6 Moderní audio technologie</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 9.6 Moderní audio technologie"></figure>
+          <p>
+            Moderní systémy mohou odstranit šum, oddělit zdroje nebo vytvářet prostorový zvuk.
+            Aktivní potlačení šumu generuje protifázní signál, který se míchá se vstupním zvukem
+            a ruší nežádoucí šum z okolí.
+            Prostorové reprodukční systémy používají více kanálů
+            a objektové zvukové modely určují polohu zdrojů samostatně od reproduktorového uspořádání.
+          </p>
+          <p>
+            Bezdrátový přenos zvyšuje mobilitu, ale zavádí zpoždění, možné výpadky a omezení bitrate.
+            Digitální filtry umožňují korekci frekvenčních chyb místnosti i návrh simulovaných odrazů.
+            Při poslechu je důležité zachovat přirozenou hlasitost a nevyhodnocovat kvalitu podle 
+            pouhého zvýšení výkonu.
+          </p>
+        </section>
+        <section class="lesson-section" aria-labelledby="chapter-test-heading"><h2 id="chapter-test-heading">Kontrolní test ke kapitole 9</h2>
+          <form class="knowledge-check" id="chapter-9-quiz" novalidate>
+            <fieldset><legend>1. Co mění mikrofon?</legend><label><input type="radio" name="q9-1"> Elektrický signál na mechanické kmitání.</label><label><input type="radio" name="q9-1" data-correct="true"> Akustický tlak na elektrický signál.</label><label><input type="radio" name="q9-1"> Zvuk na světlo.</label></fieldset>
+            <fieldset><legend>2. Který mikrofon má největší citlivost vpředu a tlumí zvuk zezadu?</legend><label><input type="radio" name="q9-2" data-correct="true"> Kardioidní.</label><label><input type="radio" name="q9-2"> Omnidirekční.</label><label><input type="radio" name="q9-2"> Přesně nasměrovaný mikrofon.</label></fieldset>
+            <fieldset><legend>3. Co rozděluje signál na pásma pro jednotlivé reproduktory?</legend><label><input type="radio" name="q9-3"> Preamp.</label><label><input type="radio" name="q9-3" data-correct="true"> Křížová cesta.</label><label><input type="radio" name="q9-3"> Analogově-digitální převodník.</label></fieldset>
+            <fieldset><legend>4. Jaké musí být vzorkovací frekvence podle Nyquistova kritéria?</legend><label><input type="radio" name="q9-4"> Menší než nejvyšší frekvence.</label><label><input type="radio" name="q9-4" data-correct="true"> Alespoň dvakrát větší než nejvyšší zaznamenávaná frekvence.</label><label><input type="radio" name="q9-4"> Přesně stejná jako nejnižší frekvence.</label></fieldset>
+            <fieldset><legend>5. Čím se liší ztrátový kompresní formát?</legend><label><input type="radio" name="q9-5"> Vždy zachovává každý vzorek přesně.</label><label><input type="radio" name="q9-5" data-correct="true"> Zmenšuje datový tok a může odstranit méně citelně slyšitelný obsah.</label><label><input type="radio" name="q9-5"> Zvýší vzorkovací frekvence nad 1 MHz.</label></fieldset>
+            <button class="knowledge-check__submit" type="button" data-quiz-submit>Vyhodnotit test</button><p class="knowledge-check__result" data-quiz-result aria-live="polite"></p>
+          </form>
         </section>
       </main>
     </div>
@@ -96,5 +173,6 @@
       <p>© 2026 Učebnice akustiky. Vytvořeno ve VS Code s pomocí Github Copilot.</p>
       <p><a href="mailto:akustika@fyzika.net">akustika@fyzika.net</a></p>
     </footer>
+    <script src="quiz.js" defer></script>
   </body>
 </html>

@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 500" role="img" aria-labelledby="title description">
+  <title id="title">Protihluková stěna rovnoběžná se silnicí</title>
+  <desc id="description">Půdorysný obrázek ukazuje vodorovnou silnici, vodorovnou protihlukovou stěnu vedoucí rovnoběžně s silnicí a rodinný dům za stěnou. Oranžové šipky znázorňují hluk ze silnice, modré šipky odraz od stěny a zelená plocha akustický stín.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#edf6f6"/>
+      <stop offset="1" stop-color="#f8faf8"/>
+    </linearGradient>
+    <marker id="noiseArrow" markerWidth="9" markerHeight="9" refX="8" refY="4" orient="auto">
+      <path d="M0 0 9 4 0 8Z" fill="#d47742"/>
+    </marker>
+  </defs>
+
+  <rect width="960" height="500" rx="14" fill="url(#background)"/>
+  <text x="30" y="42" fill="#172b3a" font-size="20" font-weight="700">Silnice rovnoběžná s protihlukovou stěnou</text>
+
+  <rect x="0" y="98" width="960" height="196" fill="#718a65" opacity="0.28"/>
+
+  <rect x="0" y="118" width="960" height="156" fill="#59636a"/>
+  <line x1="0" y1="196" x2="960" y2="196" stroke="#f2e7c9" stroke-width="8" stroke-dasharray="44 32"/>
+  <text x="30" y="113" fill="#526575" font-size="15">silnice</text>
+
+  <g transform="translate(120 160)">
+    <rect x="0" y="0" width="110" height="42" rx="10" fill="#e1b68f" stroke="#53636a" stroke-width="3"/>
+    <path d="M22 0l16-24h42l18 24Z" fill="#d3dde0" stroke="#53636a" stroke-width="3"/>
+    <rect x="48" y="-18" width="26" height="18" fill="#83abb6"/>
+    <circle cx="24" cy="42" r="10" fill="#354d5b"/>
+    <circle cx="88" cy="42" r="10" fill="#354d5b"/>
+  </g>
+
+  <g transform="translate(360 218)">
+    <rect x="0" y="0" width="82" height="34" rx="9" fill="#d47742" stroke="#53636a" stroke-width="3"/>
+    <path d="M12 0l12-18h32l14 18Z" fill="#b6cbd0" stroke="#53636a" stroke-width="3"/>
+    <circle cx="18" cy="34" r="8" fill="#354d5b"/>
+    <circle cx="64" cy="34" r="8" fill="#354d5b"/>
+  </g>
+
+  <rect x="0" y="320" width="960" height="180" fill="#91b68f" opacity="0.58"/>
+  <rect x="100" y="300" width="760" height="52" rx="4" fill="#7f9297" stroke="#53636a" stroke-width="4"/>
+  <rect x="100" y="292" width="760" height="18" rx="4" fill="#aebdc0" stroke="#53636a" stroke-width="4"/>
+  <text x="480" y="287" fill="#172b3a" font-size="17" font-weight="700" text-anchor="middle">protihluková stěna</text>
+
+  <g stroke="#d47742" stroke-width="4" fill="none" marker-end="url(#noiseArrow)">
+    <path d="M190 274v26"/>
+    <path d="M280 274v26"/>
+    <path d="M405 274v26"/>
+    <path d="M540 274v26"/>
+    <path d="M680 274v26"/>
+  </g>
+  <text x="820" y="275" fill="#a95732" font-size="15" text-anchor="middle">hluk ze silnice</text>
+
+  <path d="M120 352h720v108H120Z" fill="#d3e2d3" opacity="0.58"/>
+  <path d="M120 352h720" fill="none" stroke="#176b87" stroke-width="3" stroke-dasharray="9 8"/>
+  <text x="480" y="430" fill="#526575" font-size="15" text-anchor="middle">akustický stín za stěnou</text>
+
+  <g transform="translate(665 365)">
+    <rect x="0" y="42" width="180" height="76" rx="2" fill="#f2d2b0" stroke="#53636a" stroke-width="4"/>
+    <path d="M-18 42 90-18l108 60Z" fill="#b56f50" stroke="#53636a" stroke-width="4" stroke-linejoin="round"/>
+    <rect x="24" y="70" width="42" height="48" fill="#8fb0bd" stroke="#53636a" stroke-width="3"/>
+    <rect x="114" y="70" width="42" height="48" fill="#8fb0bd" stroke="#53636a" stroke-width="3"/>
+    <rect x="76" y="82" width="30" height="36" fill="#7a5a46" stroke="#53636a" stroke-width="3"/>
+  </g>
+  <text x="755" y="477" fill="#172b3a" font-size="17" font-weight="700" text-anchor="middle">rodinný dům</text>
+
+  <text x="480" y="70" fill="#526575" font-size="14" text-anchor="middle">Pohled shora: silnice i protihluková stěna vedou vodorovně, tedy rovnoběžně.</text>
+</svg>

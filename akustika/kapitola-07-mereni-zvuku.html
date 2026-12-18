@@ -54,29 +54,184 @@
       <main class="content" id="main">
         <p class="eyebrow">Učebnice akustiky · kapitola 7</p>
         <h1>7. Měření zvuku</h1>
-        <p class="chapter-intro">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Nunc vitae justo at lectus posuere consequat. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae.</p>
+        <p class="chapter-intro">
+          Měření zvuku nám umožňuje objektivně popsat sílu, frekvenci a průběh zvukového signálu.
+          Nejčastěji měříme akustický tlak a jeho hladinu, a to ve vztahu k podmínkám, času
+          i citlivosti lidského sluchu. Správné měření proto vyžaduje vhodný přístroj a přesně
+          stanovenou metodu.
+        </p>
         <section class="lesson-section" id="s-7-1">
           <h2>7.1 Akustické veličiny</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration illustration--wide" role="img" aria-label="Ilustrační plocha k tématu 7.1 Akustické veličiny"></figure>
+          <p>
+            Zvuk je způsoben změnami tlaku prostředí. <strong>Akustický tlak</strong> udává okamžitou
+            odchylku tlaku od okolního tlaku a měří se v pascalech (Pa). Při měření hluku obvykle
+            používáme efektivní (RMS) akustický tlak za určité časové období.
+          </p>
+          <p>
+            <strong>Akustická intenzita</strong> je výkon přenášený zvukovou vlnou na jednotku plochy
+            a měří se ve wattech na metr čtvereční (W/m²). <strong>Akustický výkon</strong> zdroje
+            udává celkový výkon, který zdroj do okolí vyzáří, a měří se ve wattech (W). Dále zaznamenáváme
+            frekvenční složení, dobu trvání, nejvyšší hodnoty i změny hluku v čase.
+          </p>
+          <figure class="illustration illustration--fluid">
+            <img src="img/sireni-zvukove-kulove-plochy.svg" alt="Bodový zdroj zvuku uprostřed vytváří soustředné kulové plochy akustického tlaku, které se šíří do všech směrů. Vzdálenější plochy mají větší poloměr." width="960" height="500">
+          </figure>
         </section>
         <section class="lesson-section" id="s-7-2">
           <h2>7.2 Jednotka decibel (dB)</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
+          <p>
+            Protože akustické tlaky i intenzity mohou mít velmi široký rozsah hodnot, používá se
+            logaritmická stupnice decibelů. Hladina akustického tlaku ve vzduchu je vyjádřena vztahem
+          </p>
+          <p class="equation" role="math" aria-label="Hladina akustického tlaku se rovná 20 krát dekadický logaritmus efektivního tlaku děleného referenčním tlakem">
+            <var>L</var><sub>p</sub> = 20&nbsp;log<sub>10</sub><span class="fraction" aria-hidden="true"><span><var>p</var></span><span><var>p</var><sub>0</sub></span></span>
+          </p>
+          <p>
+            Referenční tlak ve vzduchu je <var>p</var><sub>0</sub> = 20&nbsp;µPa. Zvýšení hladiny o 20&nbsp;dB
+            znamená zvýšení akustického tlaku desetkrát. Hladina akustického výkonu nebo intenzity
+            se naopak při každém zdvojnásobení výkonu nebo intenzity zvýší přibližně o 3&nbsp;dB.
+          </p>
+          <p>
+            Hodnoty <strong>dB(A)</strong> jsou upravené vážením frekvencí tak, aby lépe odpovídaly citlivosti
+            lidského ucha při běžných hlasitostech. Váha <strong>dB(C)</strong> se používá například
+            při měření silných zvuků, kde jsou nízké frekvence zastoupeny více. 
+            Jednotku decibel proto vždy uvádíme jako jednotku spolu s metodou měření, 
+            například dB(A), nikoli pouze jako „dB“.
+          </p>
         </section>
         <section class="lesson-section" id="s-7-3">
-          <h2>7.3 Hlukoměry a měřicí metody</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 7.3 Hlukoměry a měřicí metody"></figure>
+          <h2>7.3 Hlukoměry a měření metodou</h2>
+          <p>
+            Hlukoměr převádí akustický tlak působící na mikrofon na elektrický signál a zobrazuje
+            hladinu zvuku. Přístroj má více časových charakteristik. Při měření impulsního zvuku
+            využijeme rychlou odezvu; pomalá odezva může proměnlivý hluk více vyhlazovat.
+          </p>
+          <p>
+            Před měřením se hlukoměr kalibruje a v terénu se umístí tak, aby na mikrofon vlivem
+            měření neodraženě působil okolní hluk. Přístroj nesmí být zakryt nebo držen příliš blízko
+            těla. Zaznamenáváme místo, výšku, dobu měření, podmínky, frekvenční váhu i časovou
+            charakteristiku. Výsledky měření proměnlivého hluku se často vyhodnocují jako ekvivalentní
+            hladina <var>L</var><sub>Aeq</sub> za stanovený interval.
+          </p>
         </section>
         <section class="lesson-section" id="s-7-4">
           <h2>7.4 Vyhodnocení hlukové zátěže</h2>
-          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer sed felis non erat facilisis pretium. Vivamus euismod, neque at feugiat tincidunt, justo metus consequat arcu, vitae posuere sapien lectus quis erat.</p>
-          <p>Praesent commodo, nisl sed cursus dictum, arcu lorem tincidunt magna, sit amet consequat erat neque sed odio. Donec at justo ac erat suscipit malesuada. Sed ut perspiciatis unde omnis iste natus error sit voluptatem.</p>
-          <figure class="illustration" role="img" aria-label="Ilustrační plocha k tématu 7.4 Vyhodnocení hlukové zátěže"></figure>
+          <p>
+            Jedna okamžitá hodnota nepopíše celý hlukový jev. Proto se u měřeného období určuje
+            ekvivalentní hladina <var>L</var><sub>Aeq</sub>, která představuje konstantní úroveň o stejném
+            energetickém účinku. Kromě ní se sledují špičkové hladiny, kolik času hluk překračuje
+            stanovené limity a jaké jsou odlišné denní a noční podmínky.
+          </p>
+          <p>
+            Dlouhodobá zátěž závisí na intenzitě i době působení. Pokud se intenzita zdvojnásobí,
+            hladina akustické intenzity se zvýší přibližně o 3&nbsp;dB. Při zapnutí dalšího stejného zdroje
+            však uvedený nárůst platí pouze tehdy, jsou-li zdroje nekorelované a jejich signály se
+            nesčítají podle fáze.
+          </p>
+          <p>
+            Výsledné hodnocení musí zohlednit účel měření i právní limity. V praxi rozlišujeme například
+            pracovní prostředí, hluk v bytovém prostředí a hluk dopravy. Proto má smysl uvést nejen
+            výsledek v dB(A), ale také místo, dobu, charakter hluku a použitou měřicí metodu.
+          </p>
+          <h3>Právní a hygienické normy v České republice</h3>
+          <ul>
+            <li>
+              <a href="https://e-sbirka.gov.cz/sb/2007/361" target="_blank" rel="noopener noreferrer">
+                Nařízení vlády č. 361/2007 Sb. – podmínky ochrany zdraví při práci
+              </a>, které stanovuje ochranné limity a další podmínky ochrany před hlukem a vibracemi na pracovišti.
+            </li>
+            <li>
+              <a href="https://e-sbirka.gov.cz/sb/2003/6" target="_blank" rel="noopener noreferrer">
+                Vyhláška č. 6/2003 Sb. – ochrana zdraví před nepříznivými účinky hluku a vibrací
+              </a>, která upravuje hygienické limity a hodnocení hluku a vibrací ve venkovním i vnitřním prostředí.
+            </li>
+            <li>
+              <a href="https://e-sbirka.gov.cz/sb/2000/258" target="_blank" rel="noopener noreferrer">
+                Zákon č. 258/2000 Sb. – ochrana veřejného zdraví
+              </a>, který tvoří základní právní rámec ochrany obyvatel před zdravotními riziky, mimo jiné i před hlukem.
+            </li>
+          </ul>
+          <p>
+            Před použitím vždy ověřte platné znění předpisu a případné novely.
+          </p>
+        </section>
+        <section class="lesson-section" aria-labelledby="chapter-test-heading">
+          <h2 id="chapter-test-heading">Kontrolní test ke kapitole 7</h2>
+          <form class="knowledge-check" id="chapter-7-quiz" novalidate>
+            <fieldset>
+              <legend>1. Jak se měří akustický tlak?</legend>
+              <label><input type="radio" name="q7-1"> Ve wattech na metr čtvereční.</label>
+              <label><input type="radio" name="q7-1" data-correct="true"> V pascalech.</label>
+              <label><input type="radio" name="q7-1"> V decibelech bez dalšího údajů.</label>
+            </fieldset>
+            <fieldset>
+              <legend>2. Co znamená zvýšení hladiny akustického tlaku o 20 dB?</legend>
+              <label><input type="radio" name="q7-2"> Akustický tlak se zdvojnásobí.</label>
+              <label><input type="radio" name="q7-2"> Akustický tlak se zvětší dvacetkrát.</label>
+              <label><input type="radio" name="q7-2" data-correct="true"> Efektivní akustický tlak se zvětší desetkrát.</label>
+            </fieldset>
+            <fieldset>
+              <legend>3. K čemu se používá váha dB(A)?</legend>
+              <label><input type="radio" name="q7-3" data-correct="true"> Upravit měření podle citlivosti lidského sluchu na různé frekvence.</label>
+              <label><input type="radio" name="q7-3"> Převést akustický výkon na pascaly.</label>
+              <label><input type="radio" name="q7-3"> Vypočítat vždy přesnou výšku tónu.</label>
+            </fieldset>
+            <fieldset>
+              <legend>4. Co je nutné u hlukoměru před měřením v terénu?</legend>
+              <label><input type="radio" name="q7-4"> Kalibraci lze vynechat, když přístroj ukazuje normální hodnoty.</label>
+              <label><input type="radio" name="q7-4" data-correct="true"> Ověřit kalibraci a umístit mikrofon tak, aby měření nebylo rušeno držením přístroje.</label>
+              <label><input type="radio" name="q7-4"> Zakrýt mikrofon rukou, aby nebyl ovlivněn větrem.</label>
+            </fieldset>
+            <fieldset>
+              <legend>5. Co popisuje ekvivalentní hladina L<sub>Aeq</sub>?</legend>
+              <label><input type="radio" name="q7-5"> Pouze nejvyšší špičku měřeného zvuku.</label>
+              <label><input type="radio" name="q7-5" data-correct="true"> Konstantní úroveň se stejným energetickým účinkem za stanovené období.</label>
+              <label><input type="radio" name="q7-5"> Frekvenci zdroje hluku.</label>
+            </fieldset>
+            <button class="knowledge-check__submit" type="button" data-quiz-submit>Vyhodnotit test</button>
+            <p class="knowledge-check__result" data-quiz-result aria-live="polite"></p>
+          </form>
+        </section>
+        <section class="lesson-section" aria-labelledby="chapter-exercises-heading">
+          <h2 id="chapter-exercises-heading">Početní cvičení</h2>
+          <h3>1. Hladina akustického tlaku</h3>
+          <p>
+            Hlukoměr naměřil efektivní akustický tlak <var>p</var> = 0,002&nbsp;Pa.
+            Referenční tlak ve vzduchu je <var>p</var><sub>0</sub> = 20&nbsp;µPa.
+            Vypočítejte hladinu akustického tlaku v dB.
+          </p>
+          <details>
+            <summary>Zobrazit řešení</summary>
+            <p>Referenční tlak převedeme na pascaly: 20&nbsp;µPa = 0,00002&nbsp;Pa.</p>
+            <p class="equation" role="math" aria-label="Hladina akustického tlaku se rovná 20 krát dekadický logaritmus 0,002 děleno 0,00002, což je 20 krát logaritmus 100, tedy 40 decibelů">
+              <var>L</var><sub>p</sub> = 20&nbsp;log<sub>10</sub><span class="fraction" aria-hidden="true"><span>0,002</span><span>0,00002</span></span>
+              = 20&nbsp;log<sub>10</sub>&nbsp;100 = 40&nbsp;dB
+            </p>
+            <p>Hladina akustického tlaku je 40&nbsp;dB. Při použití váhové křivky by se označení mělo doplnit, například dB(A).</p>
+          </details>
+          <h3>2. Zvýšení hladiny dvou stejných zdrojů</h3>
+          <p>
+            Jeden nekorelovaný zdroj vytváří hladinu akustické intenzity 60&nbsp;dB.
+            Druhý stejný zdroj se zapne vedle něj. O kolik decibelů se hladina zvýší
+            a jaká bude výsledná hladina, pokud se intenzity sčítají?
+          </p>
+          <details>
+            <summary>Zobrazit řešení</summary>
+            <p>
+              Intenzita se při zapnutí druhého stejně silného zdroje zdvojnásobí:
+              <var>I</var><sub>2</sub> = 2<var>I</var><sub>1</sub>. Rozdíl hladin vypočítáme jako
+            </p>
+            <p class="equation" role="math" aria-label="Rozdíl hladin se rovná 10 krát dekadický logaritmus 2, přibližně 3 decibelů">
+              Δ<var>L</var> = 10&nbsp;log<sub>10</sub>&nbsp;2 ≈ 3&nbsp;dB
+            </p>
+            <p class="equation" role="math" aria-label="Výsledná hladina je 60 plus 3, tedy 63 decibelů">
+              <var>L</var><sub>výsledná</sub> = 60 + 3 ≈ 63&nbsp;dB
+            </p>
+            <p>
+              Výsledná hladina je přibližně 63&nbsp;dB. Toto platí, pokud zdroje nejsou korelované
+              a jejich intenzity se elektricky nebo akusticky nesčítají podle fáze.
+            </p>
+          </details>
         </section>
       </main>
     </div>
@@ -84,5 +239,6 @@
       <p>© 2026 Učebnice akustiky. Vytvořeno ve VS Code s pomocí Github Copilot.</p>
       <p><a href="mailto:akustika@fyzika.net">akustika@fyzika.net</a></p>
     </footer>
+    <script src="quiz.js" defer></script>
   </body>
 </html>
